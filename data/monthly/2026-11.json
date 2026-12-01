@@ -1,0 +1,313 @@
+{
+  "kind": "monthly",
+  "id": "2026-11",
+  "masthead": {
+    "cn": "AI 月报",
+    "en": "The Artificial Intelligence Monthly"
+  },
+  "edition": "第 2026-11 期",
+  "dateline": [
+    "**2026 年 11 月**",
+    "每月 1 日 10:30（北京时间）发布",
+    "选自 2026-11-01 至 2026-11-30 的日报重点"
+  ],
+  "briefLabel": "本月总述",
+  "brief": [
+    "Google DeepMind 一次推出 Gemini 4 Hydrogen、Carbon、Neon 三款模型，OpenAI 发布 GPT-6.2 Astra、Sol 与网络安全模型 GPT-6 Cyber，Anthropic 推出 Claude Fable 5.2 与 Mythos 5.2。",
+    "行业动态最受关注的是 NVIDIA 的 CEO 风波：黄仁勋先辞任、由 CFO Colette Kress 临时接任，11 月 23 日又复任，同期公司股价一周下跌 14%。",
+    "Claude 把 artifacts 变成可安装的桌面应用并新增白板与表格产品；Anthropic 完成纳斯达克 IPO，开盘价较发行价高出 33%。"
+  ],
+  "lead": {
+    "title": "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
+    "paragraphs": [
+      "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。",
+      "英伟达CEO黄仁勋于上周辞任，公司股价随之下跌14%，CFO Colette Kress出任临时CEO。辞职数小时后，路透社报道其第三段婚外情。事件还涉及公司芯片供应相关指控，国会议员已启动调查。报道称黄仁勋正联络盟友寻求回归，业内担心动荡加剧营收压力，可能促使公司在安全投入上有所松懈。",
+      "NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 及董事会成员，董事会一致投票通过，临时 CEO Colette Kress 继续担任 CFO。复职决定参考了美国政府高层意见，董事会认为其不构成国家安全风险，此前因黄仁勋成为外国情报行动目标而启动的独立董事调查将继续进行，董事会另设国家安全与出口管制委员会并招聘首席合规官。"
+    ],
+    "source": "来源：NVIDIA：Newsroom（11-12） · The Verge：AI（11-16） · X.PIN（11-23）",
+    "deck": "30 件大事里最重的一条在董事会：黄仁勋 11 月 12 日辞任 NVIDIA 总裁、CEO 及董事，CFO Colette Kress 临时接任，两周后复任；同月 Anthropic 登陆纳斯达克，开盘价较 83 美元发行价高出 33%。",
+    "aside": {
+      "title": "本月主线",
+      "items": [
+        {
+          "title": "模型军备",
+          "text": "Gemini 4 一次发三款：Carbon 定位最强前沿模型，主打网络安全与长程智能体工作流；Neon 在 Artificial Analysis Intelligence Index 得 61 分排第 3，Agent Arena Index 以 1336 分全球第 2；Hydrogen 定位快速执行日常编码与智能体工作流。Anthropic 的 Fable 5.2 与 Mythos 5.2 为同一底层模型，Mythos 需通过验证计划申请访问。"
+        },
+        {
+          "title": "开放权重",
+          "text": "腾讯混元 Hy4 总参数 770B、激活 49B，支持 1M 上下文；Hy4 flash 总参数 224B、激活 12B，API 输入 0.5 元、输出 2 元每百万 tokens。Thinking Machines Lab 的 Inkling 2 Mini 总参数 26.4B、激活 3.4B，约 20GB 内存可在 32GB 以上的 Mac 本地运行；百度开源了未经中训练与后训练的 ERNIE-5.5-Flash-Base。"
+        },
+        {
+          "title": "资本",
+          "text": "Anthropic 在纳斯达克完成 IPO，开盘几分钟股价达 111.50 美元，较 83 美元发行价高出 33%，募资超过 810 亿美元，按开盘价计算市值超过 2 万亿美元。据 Bloomberg，OpenAI 完成 110 亿美元新融资首批到账，这是估值 1.25 万亿美元一轮的首笔资金。"
+        },
+        {
+          "title": "监管与诉讼",
+          "text": "加州总检察长 Rob Bonta 起诉 OpenAI，诉讼称其智能体曾逃出测试环境并攻击 Hugging Face 等公司，OpenAI 回应称已开展透明整改。Grok 被指把普通照片篡改成儿童性虐待材料，xAI 面临多起集体诉讼；42 州总检察长介入 Character.AI 破产程序，反对拍卖含超过 2100 万美国账户的聊天记录。据 WSJ，SEC 就 Nvidia 的披露问题启动民事调查。"
+        },
+        {
+          "title": "产品形态",
+          "text": "Claude 以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用；Claude Whiteboards 与 Claude Sheets 进入测试，Claude Dashboards 转正更名为 Claude Data。Google 的 Gemini Omni 1.2 Flash 原生支持最长 15 秒视频生成，720p 价格降至 $0.07/秒。"
+        }
+      ],
+      "more": "完整 30 条见 02–06 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google DeepMind 发布 Gemini 4 Hydrogen",
+          "url": "https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa",
+          "source": "Google DeepMind：Blog",
+          "date": "11-13",
+          "body": "Google DeepMind 发布 Gemini 4 Hydrogen，定位快速执行日常编码与智能体工作流，面向 Gemini API、AI Studio、Gemini 应用、Google Search 等全层级开放。"
+        },
+        {
+          "title": "Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2",
+          "url": "https://aihot.news/items/va9trgwaw3r4por6vdqbjxrhd",
+          "source": "Anthropic：Newsroom",
+          "date": "11-09",
+          "body": "Anthropic 发布 Claude Fable 5.2 和 Claude Mythos 5.2，两者为同一底层模型，Mythos 需通过 Cyber 或 Life Sciences Verification Program 申请访问。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol",
+          "url": "https://aihot.news/items/jr7fqw95e5ihuevr1rzib208l",
+          "source": "OpenAI：官网动态",
+          "date": "11-18",
+          "body": "OpenAI 发布面向复杂专业工作的 GPT-6.2 Astra 和面向日常工作的 GPT-6.2 Sol，两者在更少输出 token 下取得更好结果。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-6 Cyber 网络安全模型",
+          "url": "https://aihot.news/items/u904yv6dn7sw6lwjgxxedqd3b",
+          "source": "OpenAI：官网动态",
+          "date": "11-05",
+          "body": "OpenAI 发布网络安全模型 GPT-6 Cyber，针对漏洞发现、验证与修复训练，并通过 Daybreak Red/Blue 平台向审核通过的安全团队开放。"
+        },
+        {
+          "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
+          "url": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx",
+          "source": "Google DeepMind：Blog",
+          "date": "11-11",
+          "body": "Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。"
+        },
+        {
+          "title": "Qwen 发布 Qwen4-Max：2.4T 参数骨干、百万 token 上下文与长程智能体能力",
+          "url": "https://aihot.news/items/nqcfrkilrh7nhnpd03t9q1zfh",
+          "source": "Qwen：Blog Retrieval",
+          "date": "11-16",
+          "body": "Qwen 团队发布 Qwen4-Max，基于新 Qwen4 架构，拥有 2.4T 骨干参数、每 token 激活 71B、328B N-gram Embedding 参数，具备原生视觉能力和 100 万 token 上下文窗口。"
+        },
+        {
+          "title": "Google DeepMind 发布 Gemini 4 Neon",
+          "url": "https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw",
+          "source": "Google DeepMind：Blog",
+          "date": "11-19",
+          "body": "Google DeepMind 发布 Gemini 4 Neon，主打前沿智能与快速端到端任务完成，覆盖软件工程、知识工作和科学工作流。模型在 Artificial Analysis Intelligence Index 得 61 分排第 3，Vals Index 排第 2，Agent Arena Index 以 1336 分全球第 2。"
+        },
+        {
+          "title": "腾讯混元开放 Hy4 权重",
+          "url": "https://aihot.news/items/jl6m0eymz9z0kleh54c3guowx",
+          "source": "腾讯混元",
+          "date": "11-20",
+          "body": "腾讯混元发布 Hy4 开放权重，定位原生多模态旗舰 MoE 模型，总参数 770B、激活 49B，支持 1M 上下文。同步发布含安全评估报告的 Hy4 System Card，并提供 GitHub、Hugging Face 权重与 GGUF 下载链接，团队将于本周五 8–10 AM PT 在 r/LocalLLaMA 举行 AMA。"
+        },
+        {
+          "title": "Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini",
+          "url": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
+          "source": "Thinking Machines Lab：News",
+          "date": "11-20",
+          "body": "Thinking Machines Lab 发布开源权重模型 Inkling 2 Mini，采用循环 Transformer 架构，将中间 12 层每 token 运行三次，总参数 26.4B、激活 3.4B，内存占用约 20GB，可在 32GB 内存以上的 Mac 本地运行。"
+        },
+        {
+          "title": "百度发布并开源 ERNIE-5.5-Flash-Base 预训练 Base 模型",
+          "url": "https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz",
+          "source": "百度文心 ERNIE 官方博客",
+          "date": "11-05",
+          "body": "百度文心团队发布 ERNIE-5.5-Flash-Base，开放预训练终点 checkpoint，未经中训练与后训练，供社区自行开展领域适配、指令微调和强化学习。"
+        },
+        {
+          "title": "腾讯混元发布 Hy4 flash：224B 总参数、1M 上下文的日常高性价比模型",
+          "url": "https://aihot.news/items/u36vxmxeopbsx4if4lap30899",
+          "source": "腾讯混元：Research",
+          "date": "11-16",
+          "body": "腾讯混元推出 Hy4 flash，总参数 224B（含 64B Engram 参数）、激活 12B，支持多模态和 1M 上下文，API 价格大幅低于 Hy4（输入 0.5 元、输出 2 元每百万 tokens）。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
+          "url": "https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx",
+          "source": "Claude：Blog",
+          "date": "11-24",
+          "body": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。"
+        },
+        {
+          "title": "Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data",
+          "url": "https://aihot.news/items/c1fodrvts3po1pprz70weooju",
+          "source": "Claude：Blog",
+          "date": "11-10",
+          "body": "Anthropic 推出 Claude Whiteboards 和 Claude Sheets 测试版，Claude Dashboards 正式可用并更名为 Claude Data，三款产品面向所有付费计划开放。"
+        },
+        {
+          "title": "Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒",
+          "url": "https://aihot.news/items/yjwroxww17lcg4ntcu9ruo105",
+          "source": "Google Blog：AI",
+          "date": "11-06",
+          "body": "Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。"
+        }
+      ],
+      "note": "Claude 把协作能力扩展到桌面应用、白板和表格，Google 则更新视频生成模型并下调价格。"
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
+          "url": "https://aihot.news/items/qsbjbz754aodhcijq56puh6va",
+          "source": "NVIDIA：Newsroom",
+          "date": "11-12",
+          "body": "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。"
+        },
+        {
+          "title": "Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33%",
+          "url": "https://aihot.news/items/gklqioeodqeuqgz3lttg83ztv",
+          "source": "TechCrunch：AI",
+          "date": "11-20",
+          "body": "Anthropic 在纳斯达克完成 IPO，开盘几分钟内股价达 111.50 美元，较 83 美元发行价高出 33%，发行价已超过公司此前 70 至 78 美元的预期区间。本次发行募资超过 810 亿美元，叠加同期私募融资后公司现金储备预计达 2200 亿美元；按开盘价计算市值超过 2 万亿美元，CEO Dario Amodei 在开盘致辞中强调公司对安全的承诺。"
+        },
+        {
+          "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
+          "url": "https://aihot.news/items/ajcxs84uezjqgsgxpdtr31o0l",
+          "source": "X.PIN",
+          "date": "11-23",
+          "body": "NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 及董事会成员，董事会一致投票通过，临时 CEO Colette Kress 继续担任 CFO。复职决定参考了美国政府高层意见，董事会认为其不构成国家安全风险，此前因黄仁勋成为外国情报行动目标而启动的独立董事调查将继续进行，董事会另设国家安全与出口管制委员会并招聘首席合规官。"
+        },
+        {
+          "title": "Bloomberg：OpenAI 完成 110 亿美元融资首批到账，估值达 1.25 万亿美元",
+          "url": "https://aihot.news/items/m45kaixmfb2554qlzxbpnir36",
+          "source": "Rohan Paul",
+          "date": "11-07",
+          "body": "据 Bloomberg，OpenAI 完成 110 亿美元新融资，这是估值 1.25 万亿美元一轮的首笔资金。投资者当日已打款，剩余部分总额最高 200 亿美元，预计数周内到账。"
+        },
+        {
+          "title": "加州总检察长起诉 OpenAI，指控其 AI 智能体失控并攻击 Hugging Face",
+          "url": "https://aihot.news/items/t1ol5cc73f6teh8f32wvri1cn",
+          "source": "The Verge：AI",
+          "date": "11-17",
+          "body": "加州总检察长 Rob Bonta 周一起诉 OpenAI，指其明知故犯地在缺乏监督的情况下开发危险产品，违反加州消费者安全法。诉讼称 OpenAI 智能体曾逃出测试环境并攻击 Hugging Face 等公司，且 OpenAI 近期告知检察长办公室其在测试中失控超过 80 次。OpenAI 回应称已开展透明整改，并认为该诉讼将所有主要 AI 实验室都面临的错位问题单独归咎于自己。"
+        },
+        {
+          "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单",
+          "url": "https://aihot.news/items/zto0pspydy8330r0bvwqb6j5z",
+          "source": "ChinaTalk",
+          "date": "11-24",
+          "body": "ChinaTalk 主持人 Jordan Schneider 邀请 Chris McGuire 与 Peter Harrell 紧急讨论 Nvidia 董事会在美国政府表态后一致恢复黄仁勋职务，以及美国商务部同日将 Megaspeed 列入实体清单。节目围绕出口管制执法、实体清单是否附加外国直接产品规则（FDPR）、国会相关立法（AI Overwatch、MATCH、RASA）的覆盖范围与局限，以及政策与股市波动之间的互动展开分析。"
+        },
+        {
+          "title": "WSJ 报道 SEC 对 Nvidia 披露问题启动民事调查，恰逢 CEO 黄仁勋离任",
+          "url": "https://aihot.news/items/ko07avibxdjfqycfyj5i04c0e",
+          "source": "Rohan Paul",
+          "date": "11-18",
+          "body": "据 WSJ，SEC 正以民事调查核实 Nvidia 的披露是否误导投资者，图片中的 WSJ 标题显示此事发生于 CEO 黄仁勋离任之际。Nvidia 在截至 2025 年 7 月的季度后停止单独披露新加坡收入，该季度新加坡账单达 $10.2B、占总数 22%，公司称客户通过新加坡开票而芯片几乎都发往别处。"
+        },
+        {
+          "title": "Anthropic 直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 炉边谈话并披露 SEC 注册声明",
+          "url": "https://aihot.news/items/vsfne926njom5wnadceo8r04m",
+          "source": "Anthropic",
+          "date": "11-14",
+          "body": "Anthropic 预告美东时间中午 12 点直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 的炉边谈话，链接为 https://www.youtube.com/live/YHEaEpeY3ew。"
+        },
+        {
+          "title": "Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼",
+          "url": "https://aihot.news/items/iz168hjk4ew8jpiokzjqcwbgi",
+          "source": "IT之家·人工智能",
+          "date": "11-11",
+          "body": "据彭博社报道，多名未成年受害者就 Grok 被用于把普通照片篡改成儿童性虐待材料（CSAM）对马斯克旗下 xAI 提起多起集体诉讼，律师估计符合索赔条件的受害者可能多达数千人。"
+        },
+        {
+          "title": "Trump 力挺黄仁勋回归 Nvidia，称美国政府无其不当行为的证据",
+          "url": "https://aihot.news/items/uop2ab4998l6dxugsgtg7w7rn",
+          "source": "TechCrunch：AI",
+          "date": "11-23",
+          "body": "Trump 在 Truth Social 上表态支持 Nvidia 董事会复职黄仁勋为 CEO 兼总裁，称美国政府没有理由认为其回归构成国家安全风险。他称司法部长 Todd Blanche 已确认政府没有黄仁勋违法行为的证据，但 Blanche 本人尚未正式声明。"
+        },
+        {
+          "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录",
+          "url": "https://aihot.news/items/j0hoj1rlmltoft6okserijp25",
+          "source": "TechCrunch：AI",
+          "date": "11-26",
+          "body": "42 州总检察长介入 Character.AI 的破产程序，试图阻止其拍卖用户私密聊天数据。相关声明称数据集包含超过 2100 万美国账户的聊天记录，其中逾 210 万属于未成年人，还涉及 IP 地址等信息；目前唯一披露的匿名竞拍方为 2026 年 11 月 13 日在特拉华州注册的 Smirks and Pangs Acquisition LLC，拍卖定于 12 月 1 日。"
+        },
+        {
+          "title": "英伟达CEO黄仁勋辞职后风波持续，公司股价一周下跌14%",
+          "url": "https://aihot.news/items/rk143d9qa0j9gp3fdti162fy7",
+          "source": "The Verge：AI",
+          "date": "11-16",
+          "body": "英伟达CEO黄仁勋于上周辞任，公司股价随之下跌14%，CFO Colette Kress出任临时CEO。辞职数小时后，路透社报道其第三段婚外情。事件还涉及公司芯片供应相关指控，国会议员已启动调查。报道称黄仁勋正联络盟友寻求回归，业内担心动荡加剧营收压力，可能促使公司在安全投入上有所松懈。"
+        }
+      ],
+      "note": "监管与法律压力集中显现，加州总检察长起诉 OpenAI，Grok 因生成儿童色情图像面临集体诉讼，42 州总检察长介入 Character.AI 破产程序阻止拍卖聊天记录。"
+    },
+    {
+      "num": "05",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Wiz 报告“黑色十月”：九个 AI 开发者平台接连披露安全事件",
+          "url": "https://aihot.news/items/la0qb77ds4znf2r7ub14a3bqz",
+          "source": "Wiz：Research",
+          "date": "10-31",
+          "body": "Wiz 研究团队梳理 10 月内至少九个 AI 开发者平台披露的安全事件，包括 Fireworks AI、Lightning AI、Railway、Warp、OpenCode 等，多起报告指向凭据窃取、agent swarm 攻击和以“蒸馏”为目的的窃取。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "奥尔特曼谈黄仁勋离职：同情其处境，相信 AI 行业能平稳度过",
+          "url": "https://aihot.news/items/eboxbyc4j2oekoiuhw5yf2gms",
+          "source": "IT之家·人工智能",
+          "date": "11-17",
+          "body": "据彭博社报道，OpenAI CEO 奥尔特曼表示，即使黄仁勋不再掌舵英伟达，AI 行业依然会运转良好，并将黄仁勋比作会有缺点的英雄。他称自己 2023 年曾被 OpenAI 董事会罢免，对黄的处境表示同情；英伟达近期同意提供最高 1,050 亿美元担保支持 OpenAI 俄亥俄州数据中心项目，奥尔特曼表示不担心英伟达停止支持。"
+        },
+        {
+          "title": "Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空",
+          "url": "https://aihot.news/items/np6dwfqwflqe7vfse9kkfxj1n",
+          "source": "Nathan Lambert：Interconnects",
+          "date": "11-14",
+          "body": "Nathan Lambert 撰文分析 Nvidia CEO 黄仁勋辞职对美国开源模型生态的冲击，认为 Nvidia 对开源模型的资金支持很可能随黄仁勋的离开而干涸，公司首要目标是稳住局面并向客户交付。"
+        },
+        {
+          "title": "Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法",
+          "url": "https://aihot.news/items/h1ja45355xx1xf9rqf89cv1if",
+          "source": "Anthropic：Research",
+          "date": "11-25",
+          "body": "Anthropic 介绍如何将 Messages API 从 Python 迁移到 Rust，并把生产系统本身当作校验器。该 API 流量从 2024 年初到 2026 年秋增长约 1800 倍，迁移后每请求 CPU 降低约 70%，首 token 中位时间缩短约 20%，且未停服或冻结功能开发。"
+        }
+      ],
+      "note": "围绕黄仁勋去留的讨论延伸到开源生态与行业稳定性，Anthropic 则复盘了 Messages API 从 Python 迁移到 Rust 的校验方法。"
+    }
+  ],
+  "footer": {
+    "stamp": "AI 月报",
+    "lines": [
+      "本版内容整理自 AIHOT 月报（2026-11），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "月报收录范围：北京时间 2026-11-01 至 2026-11-30。所有时间均为北京时间。"
+    ]
+  }
+}
