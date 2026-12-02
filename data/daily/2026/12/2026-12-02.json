@@ -1,0 +1,243 @@
+{
+  "kind": "daily",
+  "id": "2026-12-02",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261202 期",
+  "dateline": [
+    "**2026 年 12 月 2 日**　星期三",
+    "北京时间（UTC+8）",
+    "本版收录 12-01 08:00 至 12-02 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（**1.1T 总参数 / 55B 激活**，1M 上下文），SGLang、Miles 与 vLLM 当天即支持，Artificial Analysis 评测其得 **38 分**、登顶美国开放权重模型。",
+    "据 Financial Times 与 The Information 报道，OpenAI **2000 亿美元**融资推进受阻、估值降至 1.25 万亿美元，今年现金消耗预计达 **450 亿美元**，比 2 月预测高出 80%。",
+    "Google DeepMind 开源 CellGemma 细胞响应预测模型（Apache 2.0，训练超过 **5.64 亿**个细胞状态），阶跃星辰同期发布 **600B** 参数 Sparse MoE 旗舰模型 Step 5。"
+  ],
+  "lead": {
+    "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+    "paragraphs": [
+      "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+      "vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。",
+      "据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。"
+    ],
+    "source": "来源：LMSYS Blog · vLLM 官方博客（12-01）· Artificial Analysis（12-02）· The Information",
+    "kicker": "产品发布 · 1.1T 参数的 Day-0",
+    "deck": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（**1.1T 总参数 / 55B 激活**），SGLang、Miles 与 vLLM 当天即给出支持，Artificial Analysis 评测其得 **38 分**、登顶美国开放权重模型。",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "轨道上的 Vera Rubin",
+          "text": "NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。"
+        },
+        {
+          "title": "Zero Energy 靶场",
+          "text": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。"
+        },
+        {
+          "title": "2100 万账户数据待售",
+          "text": "破产的 Character.AI 正拍卖约 2100 万美国账户数据，包括对话、IP 地址、位置元数据和内部风险评分，目前唯一已披露买家为出价 1000 万美元的匿名 Smirks and Pangs Acquisition LLC。"
+        },
+        {
+          "title": "DeepInfer 上昇腾",
+          "text": "深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。"
+        },
+        {
+          "title": "600B 的 Step 5",
+          "text": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。"
+        }
+      ],
+      "more": "本期共 22 条，见 02–07 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+          "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+          "source": "Google DeepMind：Blog · 另外 7 家也报道了",
+          "body": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。"
+        },
+        {
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "source": "阶跃星辰 StepFun · 另外 3 家也报道了",
+          "body": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。"
+        },
+        {
+          "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+          "url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+          "source": "Ai2 / Allen Institute for AI · 另外 1 家也报道了",
+          "body": "Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+          "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+          "source": "LMSYS Blog",
+          "body": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。"
+        },
+        {
+          "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+          "url": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+          "source": "公众号：DeepSeek · 另外 1 家也报道了",
+          "body": "深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。"
+        },
+        {
+          "title": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台",
+          "url": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+          "source": "NVIDIA：Newsroom · 另外 6 家也报道了",
+          "body": "NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+          "url": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+          "source": "The Decoder：AI News · 另外 1 家也报道了",
+          "body": "据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。"
+        },
+        {
+          "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+          "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+          "source": "Rohan Paul · 另外 1 家也报道了",
+          "body": "据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。"
+        },
+        {
+          "title": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent",
+          "url": "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+          "source": "NVIDIA：Newsroom · 另外 2 家也报道了",
+          "body": "NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+          "url": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+          "source": "英国 AI Security Institute：Blog · 另外 1 家也报道了",
+          "body": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。"
+        },
+        {
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "source": "Rohan Paul",
+          "body": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。"
+        },
+        {
+          "title": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全",
+          "url": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
+          "source": "Cloudflare AI 博客 · 另外 3 家也报道了",
+          "body": "Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenRouter 实测如何降低 AI Agent 的 token 用量",
+          "url": "https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx",
+          "source": "OpenRouter：Announcements",
+          "date": "12-01 08:00",
+          "body": "OpenRouter 在其 API 上重放一个 40 步、约 260K token 的编码 agent 会话，在六种上下文设置下实测 token、缓存命中、成本与准确率。"
+        },
+        {
+          "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+          "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+          "source": "Artificial Analysis",
+          "date": "12-02 05:40",
+          "body": "Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。"
+        },
+        {
+          "title": "实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%",
+          "url": "https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9",
+          "source": "Hacker News：AI 热帖",
+          "date": "12-01 08:00",
+          "body": "基于 30 天（2026 年 10 月 24 日至 11 月 22 日）生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，GPT 为 9.3%，差异源于默认 TTL（Claude 5 分钟、GPT 30 分钟）而非行为差异。"
+        },
+        {
+          "title": "vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持",
+          "url": "https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f",
+          "source": "vLLM 官方博客",
+          "date": "12-01 08:00",
+          "body": "vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。"
+        },
+        {
+          "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+          "source": "TechCrunch：AI",
+          "date": "12-02 05:21",
+          "body": "破产的 Character.AI 正拍卖约 2100 万美国账户数据，包括对话、IP 地址、位置元数据和内部风险评分，目前唯一已披露买家为出价 1000 万美元的匿名 Smirks and Pangs Acquisition LLC。"
+        },
+        {
+          "title": "Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放",
+          "url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+          "source": "Google Antigravity",
+          "date": "12-02 06:31",
+          "body": "Google Antigravity 推出 Gemini 4 Hydrogen，面向 Pro、Ultra 和企业等付费用户提供日常编码与智能体工作流能力。"
+        },
+        {
+          "title": "Claude 上线 Apple Watch 语音对话并在月度回顾中显示使用时长",
+          "url": "https://aihot.news/items/qukgpm8p1le9wuzorux9w795t",
+          "source": "Claude 应用发布说明",
+          "date": "12-01 08:00",
+          "body": "Claude 发布应用更新，新增 Apple Watch 语音对话功能，面向 Free、Pro、Max、Ultra、Team 和 Enterprise 全部计划开放，Enterprise 计划默认关闭，且不适用于 Claude for Intune 或部分组织。设置中 Reflect 页面的月度回顾新增使用时长估算，统计自 2026 年 11 月 22 日起的天数。"
+        },
+        {
+          "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+          "url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+          "source": "OpenAI 官网动态",
+          "date": "12-02 00:30",
+          "body": "OpenAI 宣布扩大与 AWS 的合作，将 Cyber 模型接入 Amazon Bedrock，面向企业网络安全防御与 AI 落地。符合条件的 AWS 客户可通过 Daybreak Red 使用 GPT‑6 Cyber，通过 Daybreak Blue 使用 GPT‑6 Sol 和 GPT‑6 Luna 测试防御，GPT‑6.2 Cyber 即将上线 Bedrock。"
+        },
+        {
+          "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
+          "url": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
+          "source": "Google DeepMind：Blog",
+          "date": "12-02 00:58",
+          "body": "Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。"
+        },
+        {
+          "title": "NVIDIA 发布 Space 平台：Kyber Galaxy 轨道数据中心与 GeoNeMo 地理空间智能体工具包",
+          "url": "https://aihot.news/items/tdzy2hrlxc9wytvyo4p5pympx",
+          "source": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+          "date": "12-01 00:00",
+          "body": "NVIDIA 发布 Space Computing 全栈平台，包含面向轨道数据中心的 Kyber Galaxy 和开源地理空间智能体工具包 GeoNeMo。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-02），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-01 08:00 至 12-02 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
