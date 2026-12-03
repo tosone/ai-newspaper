@@ -1,0 +1,228 @@
+{
+  "kind": "daily",
+  "id": "2026-12-03",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261203 期",
+  "dateline": [
+    "**2026 年 12 月 3 日**　星期四",
+    "北京时间（UTC+8）",
+    "本版收录 12-02 08:00 至 12-03 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "Google 开始推送 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端；此前 Gemini 的任务代办能力已免费扩至 **184 个**国家和地区。",
+    "OpenAI 把 ChatGPT Dots 扩展到全球 Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启；Perplexity 披露拦下一起自主 AI 智能体窃取云凭据的攻击。",
+    "英国 AISI 报告称前沿模型的可监控性正在减弱，GPT-6 Astra 无可见推理即可解出约需竞赛级学生 **40 分钟**的数学题；Anthropic 对约 2000 名用户的观察研究显示，使用方式比使用时长更影响幸福感。"
+  ],
+  "lead": {
+    "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+    "paragraphs": [
+      "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+      "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+      "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。"
+    ],
+    "source": "来源：Google AI · OpenAI 官网动态 · 英国 AI Security Institute：Blog",
+    "kicker": "产品发布 · Gemini 4 Live 三端推送",
+    "deck": "Google 开始向消费者、开发者和企业三端推送 Gemini 4 Live 与 Gemini 4 Live Translate；同日 OpenAI 把主动式个人助理 ChatGPT Dots 扩至全球付费计划，英国 AISI 报告则指出前沿模型的可监控性多项基础正在减弱。",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "4B 到 27B 的 MolmoWeb 2",
+          "text": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。"
+        },
+        {
+          "title": "Paged Experts 进主干",
+          "text": "SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。"
+        },
+        {
+          "title": "使用方式比时长更重要",
+          "text": "Anthropic 对约 2000 名 Claude 用户开展付费观察研究，六个月后随访其中 624 人：使用时长与幸福感几乎没有关联，有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高。"
+        },
+        {
+          "title": "水印与 C2PA",
+          "text": "Mistral 在产品与推理层上线生成内容标记和检测能力，采用水印与符合 C2PA 规范的元数据两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。"
+        },
+        {
+          "title": "中位 $0.41 / $1.93",
+          "text": "OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。"
+        }
+      ],
+      "more": "本期共 19 条，见 02–07 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+          "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+          "source": "Ai2 / Allen Institute for AI · 另外 1 家也报道了",
+          "body": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "source": "Google AI · 另外 12 家也报道了",
+          "body": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。"
+        },
+        {
+          "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+          "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+          "source": "OpenAI 官网动态 · 另外 11 家也报道了",
+          "body": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。"
+        },
+        {
+          "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+          "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+          "source": "Mistral AI：News · 另外 1 家也报道了",
+          "body": "Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。"
+        },
+        {
+          "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+          "url": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+          "source": "LMSYS Blog",
+          "body": "SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+          "source": "Perplexity · 另外 2 家也报道了",
+          "body": "Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+        },
+        {
+          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+          "source": "Latent Space",
+          "body": "Latent Space 的 AINews 期刊汇总 12 月 1 日动态。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+          "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+          "source": "英国 AI Security Institute：Blog",
+          "body": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。"
+        },
+        {
+          "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+          "source": "BAIR：Berkeley AI Research Blog",
+          "body": "BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。"
+        },
+        {
+          "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+          "url": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+          "source": "Anthropic：Research · 另外 2 家也报道了",
+          "body": "Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。"
+        },
+        {
+          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+          "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+          "source": "Rohan Paul",
+          "body": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+          "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+          "source": "OpenRouter：Announcements",
+          "body": "OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。"
+        }
+      ]
+    },
+    {
+      "num": "07",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+          "url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+          "source": "OpenRouter：Announcements",
+          "date": "12-02 08:00",
+          "body": "OpenRouter 在 9K、66K、330K tokens 三档目录上用 40 个问题实测 RAG 与 CAG。"
+        },
+        {
+          "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+          "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+          "source": "Josh Woodward",
+          "date": "12-03 04:49",
+          "body": "Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。"
+        },
+        {
+          "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
+          "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
+          "source": "Addy Osmani",
+          "date": "12-02 15:19",
+          "body": "Addy Osmani 发表长文，认为当下模型能力足以支撑比大多数人设定高 10 到 100 倍的目标，限制往往来自人和模型自身的保守预估。"
+        },
+        {
+          "title": "Mistral 发布生成内容标记与检测工具",
+          "url": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr",
+          "source": "Mistral AI：News",
+          "date": "12-02 18:43",
+          "body": "Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。"
+        },
+        {
+          "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+          "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+          "source": "Ado Kukic",
+          "date": "12-03 00:17",
+          "body": "Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮'让我看看 diff'的等待。"
+        },
+        {
+          "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+          "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+          "source": "CMU：Machine Learning Blog",
+          "date": "12-03 03:12",
+          "body": "CMU 团队开发 Safety Nudges 浏览器扩展，由另一个模型供应商的 LLM 审查 ChatGPT 和 Claude 对话，按 14 类问题（如过度自信、幻觉、谄媚、拟人化语言）给出可解释的安全提示。"
+        },
+        {
+          "title": "Meta 发布 Muse Charm 硬件产品",
+          "url": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v",
+          "source": "Mark Zuckerberg",
+          "date": "12-02 01:30"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-03），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-02 08:00 至 12-03 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
