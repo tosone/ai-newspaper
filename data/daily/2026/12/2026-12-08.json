@@ -1,0 +1,198 @@
+{
+  "kind": "daily",
+  "id": "2026-12-08",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261208 期",
+  "dateline": [
+    "**2026 年 12 月 8 日**　星期二",
+    "北京时间（UTC+8）",
+    "本版收录 12-07 08:00 至 12-08 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（**超 8 万名参与者**），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+    "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视；2019 年 Nvidia 以 **69 亿美元**收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+    "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 **Standard、High、Max 三档**努力等级；12-05 的日报曾报道过这件事，本期为新进展。"
+  ],
+  "lead": {
+    "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+    "kicker": "AI 影响评估 · 五类能力两年实证",
+    "deck": "英国 AI Security Institute 总结两年来的数十项实证研究（**超 8 万名参与者**），梳理 AI 在关系建立、信息推断、心智理论、主动说服与身份隐藏五方面的能力；同日黄仁勋在国会质询时承认与中国政府存在非公开协议，GitHub Copilot Fusion 则正式开放。",
+    "paragraphs": [
+      "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+      "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+      "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。跟进：2026-12-05 的日报报道过这件事，这里是新进展。"
+    ],
+    "source": "来源：英国 AI Security Institute：Blog · TechCrunch：AI · GitHub Blog（12-08）",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "百灵开源 Ling-3.2-flash",
+          "text": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。"
+        },
+        {
+          "title": "编码成本差出 50 倍",
+          "text": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。"
+        },
+        {
+          "title": "Suno 立变现规矩",
+          "text": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。"
+        },
+        {
+          "title": "Claude Code 加 advisor",
+          "text": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。"
+        }
+      ],
+      "more": "本期共 15 条，见 02–07 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+          "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+          "source": "蚂蚁百灵 · 另外 1 家也报道了",
+          "body": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+          "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+          "source": "GitHub Blog",
+          "body": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+          "extra": "跟进：2026-12-05 的日报报道过这件事，这里是新进展"
+        },
+        {
+          "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+          "url": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w",
+          "source": "Goodfire Research",
+          "body": "Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+          "source": "公众号：数字生命卡兹克",
+          "body": "作者梳理了近期AI与密码学危机的完整时间线。"
+        },
+        {
+          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+          "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+          "source": "TechCrunch：AI",
+          "body": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。"
+        },
+        {
+          "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+          "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+          "source": "TechCrunch：AI",
+          "body": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。"
+        },
+        {
+          "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+          "url": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
+          "source": "Suno：Blog · 另外 2 家也报道了",
+          "body": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+          "url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+          "source": "英国 AI Security Institute：Blog",
+          "body": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。"
+        },
+        {
+          "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+          "url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+          "source": "Anthropic：Research · 另外 1 家也报道了",
+          "body": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+          "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+          "source": "OpenRouter：Announcements",
+          "body": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。"
+        },
+        {
+          "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+          "url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+          "source": "Claude：Blog",
+          "body": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。"
+        },
+        {
+          "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+          "url": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl",
+          "source": "Lauren Tan",
+          "body": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。"
+        }
+      ]
+    },
+    {
+      "num": "07",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率",
+          "url": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me",
+          "source": "Ai2 / Allen Institute for AI",
+          "date": "12-07 16:00",
+          "body": "Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。"
+        },
+        {
+          "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+          "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+          "source": "Ado Kukic",
+          "date": "12-08 01:35",
+          "body": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。"
+        },
+        {
+          "title": "Muse 智能体上线欧盟 27 国",
+          "url": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69",
+          "source": "Muse",
+          "date": "12-07 22:06",
+          "body": "27 个国家，1 个新智能体。\n\nMuse 现已在欧盟上线 🇪🇺 https://muse.ai"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-08），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-07 08:00 至 12-08 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
