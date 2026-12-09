@@ -1,0 +1,241 @@
+{
+  "kind": "daily",
+  "id": "2026-12-09",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261209 期",
+  "dateline": [
+    "**2026 年 12 月 9 日**　星期三",
+    "北京时间（UTC+8）",
+    "本版收录 12-08 08:00 至 12-09 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持**透明背景、hex 精确取色、SVG 可编辑文本**与场景自适应效果；同日开始在 Google Pics 推出。",
+    "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，**每任务成本约为一半**，Artificial Analysis Intelligence Index v5.0.2 得分 **40.8**、每任务成本 $0.077。",
+    "引用数学家 @__alpoge__ 的帖子：其与一位暂匿名的同事大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果；abc 猜想由 Joseph Oesterlé 和 David Masser 于 1985 年提出，**41 年未解**，作者称已放出仅含陈述的材料、正式材料即将发布。"
+  ],
+  "lead": {
+    "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+    "paragraphs": [
+      "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+      "Google 宣布 Nano Banana 3 开始在 Google Pics 中推出。新能力包括将图像拆分为图层、一键移除或替换物体、混合参考图，以及从 Inspiration Gallery 中混搭创意，画面细节更清晰。",
+      "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。"
+    ],
+    "source": "来源：Google DeepMind：Blog · Google · Meta AI：Research Blog（12-09）",
+    "kicker": "图像模型 · 精确编辑与分层控制",
+    "deck": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制，同日开始在 Google Pics 推出；Meta 发布 Muse Ember 1.1，**每任务成本约为一半**，Anthropic 数学家则称借助 Claude 得到 abc 猜想等多项结果。",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "41 年未解的 abc 猜想",
+          "text": "引用数学家 @__alpoge__ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果，还包括有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink 等清单。关键是找到了正确的定义；正文指出 abc 猜想由 Joseph Oesterlé 和 David Masser 于 1985 年提出，41 年未解，位于数论中心。作者称已放出仅含陈述的 alpo.ge/statements_only.tar.gz，正式材料即将发布，并坦言部分成果 Scholze 及合作者可能早已先做到。"
+        },
+        {
+          "title": "Claude 找到矮行星候选体",
+          "text": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 shift and stack 软件并在 TESS 公开档案中发现一个明亮的新矮行星候选体，估计直径 700–900 公里，约为冥王星的三分之一，排名已知矮行星及候选体第 20 位左右。"
+        },
+        {
+          "title": "14B 的 Atlas",
+          "text": "World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。"
+        },
+        {
+          "title": "时报再诉 Grok",
+          "text": "纽约时报在旧金山联邦法院起诉马斯克的 SpaceX，指其未经授权使用时报文章训练和运行 AI 聊天机器人 Grok。诉讼称 Grok 会逐字摘录或近似改写时报内容并分流订阅，指控属系统性侵权；时报此前已起诉 OpenAI、Microsoft、Perplexity 等 AI 公司。"
+        }
+      ],
+      "more": "本期共 22 条，见 02–06 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+          "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+          "source": "Google DeepMind：Blog · 另外 21 家也报道了",
+          "body": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+          "extra": "相关：Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑 相关：Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验 相关：Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools 相关：Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑"
+        },
+        {
+          "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+          "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+          "source": "Meta AI：Research Blog · 另外 4 家也报道了",
+          "body": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+          "source": "公众号：数字生命卡兹克",
+          "body": "卡兹克用近万字梳理近期AI与密码学危机时间线。"
+        },
+        {
+          "title": "纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容",
+          "url": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7",
+          "source": "The Verge：AI · 另外 2 家也报道了",
+          "body": "纽约时报在旧金山联邦法院起诉马斯克的 SpaceX，指其未经授权使用时报文章训练和运行 AI 聊天机器人 Grok。诉讼称 Grok 会逐字摘录或近似改写时报内容并分流订阅，指控属系统性侵权；时报此前已起诉 OpenAI、Microsoft、Perplexity 等 AI 公司。"
+        },
+        {
+          "title": "Anthropic 禁止用 Claude 研究主流加密算法漏洞",
+          "url": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1",
+          "source": "TechCrunch：AI · 另外 4 家也报道了",
+          "body": "Anthropic 于周二宣布禁止用 Claude 研究广泛使用的加密标准漏洞，新护栏在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上生效，并对所有用户包括 Cyber Verification Program 成员执行。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+          "url": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
+          "source": "Anthropic：Research · 另外 2 家也报道了",
+          "body": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 shift and stack 软件并在 TESS 公开档案中发现一个明亮的新矮行星候选体，估计直径 700–900 公里，约为冥王星的三分之一，排名已知矮行星及候选体第 20 位左右。"
+        },
+        {
+          "title": "Anthropic 数学家称借助 Claude 攻克 41 年未解的 abc 猜想",
+          "url": "https://aihot.news/items/vyidfimzzdlvaggg5j3inpio8",
+          "source": "Rohan Paul",
+          "body": "引用数学家 @__alpoge__ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果，还包括有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink 等清单。关键是找到了正确的定义；正文指出 abc 猜想由 Joseph Oesterlé 和 David Masser 于 1985 年提出，41 年未解，位于数论中心。作者称已放出仅含陈述的 alpo.ge/statements_only.tar.gz，正式材料即将发布，并坦言部分成果 Scholze 及合作者可能早已先做到。"
+        },
+        {
+          "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成",
+          "url": "https://aihot.news/items/za17kiaftocbs0wl194xy35pd",
+          "source": "World Labs 官方博客 · 另外 2 家也报道了",
+          "body": "World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。"
+        },
+        {
+          "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+          "url": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+          "source": "英国 AI Security Institute：Blog",
+          "body": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+          "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+          "source": "Microsoft AI：官方博客 · 另外 5 家也报道了",
+          "body": "Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安全前沿，仅靠行业自律不够。",
+          "extra": "相关：微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案 相关：Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法"
+        },
+        {
+          "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+          "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+          "source": "Anthropic：Claude.dev 开发者博客",
+          "body": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。"
+        },
+        {
+          "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+          "url": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+          "source": "Anthropic：Claude.dev 开发者博客 · 另外 1 家也报道了",
+          "body": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+          "url": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu",
+          "source": "Ed Zitron 长文 / Where’s Your Ed At",
+          "date": "12-09 01:38",
+          "body": "Ed Zitron 发表长文，基于 NVIDIA 提交的 12b-25 延迟申报文件，分析其 10-Q 延迟披露所涉及的财务报告内部控制重大缺陷及潜在出口管制违规问题，并讨论相关芯片流向与公司治理争议。"
+        },
+        {
+          "title": "OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复",
+          "url": "https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v",
+          "source": "OpenAI",
+          "date": "12-09 06:31",
+          "body": "OpenAI 宣布 Microsoft 已修复 @SLCyberSec 用 Codex 和 Daybreak 模型发现的 Windows .NET Framework 严重漏洞，OpenAI 协调了响应。"
+        },
+        {
+          "title": "Anthropic 宣布 Claude Tag 在 Slack 正式可用",
+          "url": "https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l",
+          "source": "Claude：Blog",
+          "date": "12-08 08:00",
+          "body": "Anthropic 宣布 Claude Tag 在 Slack 正式可用，用户可在频道和群聊中 @Claude 交付工作。"
+        },
+        {
+          "title": "Nano Banana 3 开始在 Google Pics 推出",
+          "url": "https://aihot.news/items/sr8negro0jb9ce56he6n94fst",
+          "source": "Google",
+          "date": "12-09 05:07",
+          "body": "Google 宣布 Nano Banana 3 开始在 Google Pics 中推出。新能力包括将图像拆分为图层、一键移除或替换物体、混合参考图，以及从 Inspiration Gallery 中混搭创意，画面细节更清晰。"
+        },
+        {
+          "title": "Intuit QuickBooks 插件上线 Claude，面向美国小企业主与会计师开放",
+          "url": "https://aihot.news/items/p57995hxivrz2juipee98jcpi",
+          "source": "Claude：Blog",
+          "date": "12-08 08:00",
+          "body": "Anthropic 与 Intuit 合作推出 QuickBooks in Claude 插件和 Intuit Accountant Suite 插件（beta）。"
+        },
+        {
+          "title": "Dario Amodei 回应加州 AI 安全法案并给出初步看法",
+          "url": "https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x",
+          "source": "Dario Amodei",
+          "date": "12-09 05:07",
+          "body": "Dario Amodei 表示本周开始出现州级 AI 安全法案，加州公布了 ASSURE Act 和 Keep Human Control of AI Act 等法案，Anthropic 尚未表态但大体乐见其成。"
+        },
+        {
+          "title": "HappyWan 宣布加入 Runware 创意产品体系",
+          "url": "https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0",
+          "source": "HappyWan",
+          "date": "12-08 17:44",
+          "body": "HappyWan 官方宣布其视频模型 HappyWan（Wan4.0）已接入 Runware 创意产品体系，并感谢相关支持者。"
+        },
+        {
+          "title": "Trail of Bits 基于 500+ 已合并修复发布开源漏洞补丁 playbook",
+          "url": "https://aihot.news/items/dcjw829my3jxnydmqasa48162",
+          "source": "Trail of Bits：AI安全研究",
+          "date": "12-08 20:00",
+          "body": "Trail of Bits 基于 Patch the Planet 项目 500 多个已合并修复的经验，发布一套帮助更快构建、测试和审查补丁的 playbook，涉及 PHP、Node.js、SQLite、OpenSSL 等关键开源软件。"
+        },
+        {
+          "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+          "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+          "source": "公众号：数字生命卡兹克",
+          "date": "12-08 07:56",
+          "body": "作者分享近期流行的 100倍 Prompt，用妄想式目标迫使 Agent 跳出原有架构思考，给出完整提示词模板。"
+        },
+        {
+          "title": "Stanford 研究发现基准测试限制条款增长约70%，研究者可能因评测被起诉",
+          "url": "https://aihot.news/items/ycl4uow5p8ffdmk355y87739a",
+          "source": "Stanford HAI News",
+          "date": "12-08 00:00",
+          "body": "Stanford RegLab 团队发布研究，用 LLM 流水线分析近 100,000 份服务条款，识别出超过 1,500 份含基准测试限制条款的文件；在 2019-26 年的子样本中，此类条款的占比增长约 70%。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-09），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-08 08:00 至 12-09 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
