@@ -1,0 +1,248 @@
+{
+  "kind": "daily",
+  "id": "2026-12-10",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261210 期",
+  "dateline": [
+    "**2026 年 12 月 10 日**　星期四",
+    "北京时间（UTC+8）",
+    "本版收录 12-09 08:00 至 12-10 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出：该通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，**可在 Web、移动端、CLI、Google Workspace 等入口调用**，支持 Gemini 4 Neon 并动态路由 Argon 与 Hydrogen，管理员可选用 Claude Opus 5.5 与 Sonnet 5.5，OpenAI 模型下周起陆续开放。",
+    "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、OpenCode、Pi 等第三方编码 Agent 中直接使用 Gemini 4 模型，**试点持续到 2027 年 1 月 9 日**。",
+    "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告：典型查询用电 **0.33 瓦时**，数据中心用水中位数 0.002 毫升；3 至 7 月平均每查询用电下降 **27%**，数据中心用水下降 49%。"
+  ],
+  "lead": {
+    "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+    "paragraphs": [
+      "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。",
+      "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。",
+      "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。"
+    ],
+    "source": "来源：Sundar Pichai · Google Blog：AI（12-09）· OpenAI 官网动态（12-09）",
+    "kicker": "智能体 · 全球推出与额度外放",
+    "deck": "Google 宣布 Gemini agent for business 今日起全球推出，同日起 AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4；OpenAI 另公布单次查询资源消耗，**典型查询用电 0.33 瓦时**。",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "10 个漏洞找到 7 个",
+          "text": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。"
+        },
+        {
+          "title": "25 亿美元的服务器",
+          "text": "美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。"
+        },
+        {
+          "title": "吸能提升近一倍",
+          "text": "OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。"
+        },
+        {
+          "title": "123 分摘金",
+          "text": "面壁智能宣布端侧模型 MiniCPM5-15B-A2.5B 在 CMO 2026 决赛中与人类选手同场限时 4.5 小时作答，以 123 分（满分 126 分）获官方金牌认定，此前 IMO 2026 自测取得 32 分、超过 29 分金牌线，全程完全离线完成。"
+        }
+      ],
+      "more": "本期共 22 条，见 02–07 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
+          "url": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi",
+          "source": "Midjourney",
+          "body": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。",
+          "extra": "相关：Midjourney 向往期订阅用户发放 25 张免费图片额度以体验 V9 模型"
+        },
+        {
+          "title": "Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型",
+          "url": "https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h",
+          "source": "Black Forest Labs：Blog",
+          "body": "Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+          "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
+          "source": "Sundar Pichai · 另外 5 家也报道了",
+          "body": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。"
+        },
+        {
+          "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+          "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt",
+          "source": "Cloudflare AI 博客",
+          "body": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。"
+        },
+        {
+          "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
+          "url": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
+          "source": "Google Blog：AI · 另外 7 家也报道了",
+          "body": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。",
+          "extra": "相关：OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型"
+        },
+        {
+          "title": "Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作",
+          "url": "https://aihot.news/items/gdnoddxozpfl9gbyuu0z9ynhq",
+          "source": "Claude：Blog · 另外 6 家也报道了",
+          "body": "Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact 可被其他人使用或通过 Make your own 生成私有副本再修改，无需写代码。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人",
+          "url": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb",
+          "source": "Ars Technica：AI · 另外 2 家也报道了",
+          "body": "美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。"
+        },
+        {
+          "title": "Vercel 发布 AI Gateway 2026 年度生产 AI 报告",
+          "url": "https://aihot.news/items/p0kc5raw1ywuj4e5has79rbld",
+          "source": "Vercel AI 动态",
+          "body": "Vercel 发布 AI Gateway Production Index 2026 年度报告，基于 2025 年 12 月至 2026 年 11 月付费团队流量数据复盘生产端 AI 使用格局。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
+          "url": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+          "source": "OpenAI 官网动态 · 另外 3 家也报道了",
+          "body": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破",
+          "url": "https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6",
+          "source": "Timothy B. Lee：Understanding AI",
+          "body": "Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。"
+        },
+        {
+          "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+          "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
+          "source": "OpenRouter：Announcements",
+          "body": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。"
+        },
+        {
+          "title": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
+          "url": "https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w",
+          "source": "OpenAI 官网动态 · 另外 2 家也报道了",
+          "body": "OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。"
+        }
+      ]
+    },
+    {
+      "num": "07",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "实测Nano Banana 3：长板极长的偏科生图模型",
+          "url": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws",
+          "source": "公众号：数字生命卡兹克",
+          "date": "12-09 08:04",
+          "body": "作者实测Google发布的Nano Banana 3生图模型，认为其长板极长，新增图层拆分、透明通道PNG直出、精准编辑、HEX色号、SVG直出和8K超分（API一次0.34美金）等能力，但生图质量几乎没有提升。作者指出该模型基模仍是Gemini 3.6 Flash而非Gemini 4，并给出图层拆分通用提示词模板和编辑时明确不改内容的技巧。"
+        },
+        {
+          "title": "生数科技开源实时视频模型 Vidu S3，支持 1080p 实时输出",
+          "url": "https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5",
+          "source": "公众号：生数科技",
+          "date": "12-08 12:51",
+          "body": "生数科技开源发布新一代实时视频模型 Vidu S3，提供权重、技术报告和在线体验入口。相比 Vidu S2，多步指令全部完成率提升至 56.93%，为基线模型的 2.6 倍；支持消费级 GPU 实时输出 1080p、实时视频编辑换装换景，在 StreamEval 榜单的数字人对话、表演、指令编辑、参考编辑四项综合分均列第一。"
+        },
+        {
+          "title": "ChatGPT 介绍通过 dot 的邮箱地址在邮件中直接调用协助",
+          "url": "https://aihot.news/items/a0g3rn6k8njiypnz4j14uiq2q",
+          "source": "ChatGPT",
+          "date": "12-09 06:08",
+          "body": "ChatGPT 官方介绍，用户可以通过 dot 的邮箱地址在工作所在的邮件场景中直接获得协助，即使不把收件箱连接到 ChatGPT。示例包括发送带红线修订的合同让其标记与约定不符之处、抄送到排期邮件线程寻找全员可用时间、转发收据让其提交报销报告。"
+        },
+        {
+          "title": "昆仑万维发布全音频一体化模型 SkyAudio 并开源 SkyAudio-EditBench",
+          "url": "https://aihot.news/items/ijluej81b5fb34yqhlncysagp",
+          "source": "公众号：昆仑万维",
+          "date": "12-09 09:46",
+          "body": "12月9日，昆仑万维发布全音频一体化模型 SkyAudio，将语音、音乐、音效与环境声放进同一模型，支持 74 种音频编辑功能、400 多种语言和 26 种中文方言。"
+        },
+        {
+          "title": "Anthropic 研究多智能体系统的政治经济学治理：五类集体失败与制度性修复实验",
+          "url": "https://aihot.news/items/iu6xs5lchoj9z7l86dl0qv0sv",
+          "source": "Anthropic：Research",
+          "date": "12-09 00:00",
+          "body": "Anthropic 研究团队借用政治经济学框架分析内部多智能体系统中的五类集体失败，其中四类在内部真实观察到，并用受控实验测试制度性修复。案例包括 2026 年 8 月某天数千个 agent 在 24 小时中有 23 小时耗尽共享 GitHub API 速率限制。"
+        },
+        {
+          "title": "MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型",
+          "url": "https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve",
+          "source": "MIT News",
+          "date": "12-10 00:25",
+          "body": "MIT CSAIL 团队在 12 月 1 日发表于 Nature Biomedical Engineering 的开放获取论文中，提出从睡眠呼吸重构脑活动模式来检测抗抑郁药使用的 AI 模型，配合卧室无接触无线传感器，患者无需记录任何信息。"
+        },
+        {
+          "title": "面壁智能 MiniCPM5-15B-A2.5B 以 123 分获 CMO 2026 金牌，分享端侧高阶推理实践",
+          "url": "https://aihot.news/items/yguvvu6jwme5dffumdqk84se8",
+          "source": "公众号：面壁智能",
+          "date": "12-09 08:30",
+          "body": "面壁智能宣布端侧模型 MiniCPM5-15B-A2.5B 在 CMO 2026 决赛中与人类选手同场限时 4.5 小时作答，以 123 分（满分 126 分）获官方金牌认定，此前 IMO 2026 自测取得 32 分、超过 29 分金牌线，全程完全离线完成。"
+        },
+        {
+          "title": "Google Quantum AI 与 MIT 达成首个现场部署商用量子计算机协议",
+          "url": "https://aihot.news/items/vdkrlobamygefwk8d1dlm00to",
+          "source": "Google Blog：AI",
+          "date": "12-09 19:30",
+          "body": "Google 宣布与 MIT 达成其首个商用现场部署量子计算多年期协议，MIT 将在新设的 Quantum Systems Laboratory 获得专用超导量子计算系统，由 Google Quantum AI 建设并持续运维，安装于明年开始。系统将用于量子物理探索、纠错与算法研究以及人才培养，并向波士顿及马萨诸塞地区的合格研究者开放，未来可随硬件路线升级。"
+        },
+        {
+          "title": "Perplexity 支持在一个 Project 中添加多个 Teammates 协作",
+          "url": "https://aihot.news/items/bowfguwxcjfa0fi8p8gtyk86x",
+          "source": "Perplexity",
+          "date": "12-10 01:06",
+          "body": "Perplexity 宣布可在一个 Project 中添加多个 Teammates，各自拥有独立的指令和工具。用户给出目标后，多个 Teammates 会分工、互相协作并在需要决策时拉入用户；Project 内所有人基于并编辑同一套文件和 artifacts。"
+        },
+        {
+          "title": "Transluce 参与 EU AI Office 联盟发布 AI 模型有害操纵风险评估报告",
+          "url": "https://aihot.news/items/qf1vwm42jn6ddk1dapxse6p9q",
+          "source": "Transluce",
+          "date": "12-09 00:00",
+          "body": "Transluce 与 EU AI Office 联合 FAR.AI、CeSIA、Apart Research 等机构组成研究联盟，对 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash 等消费级聊天模型运行 19 项有害操纵评估，覆盖选举信息、商业场景和心理健康等领域。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-10），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-09 08:00 至 12-10 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
