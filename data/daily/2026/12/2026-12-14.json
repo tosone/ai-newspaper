@@ -1,0 +1,121 @@
+{
+  "kind": "daily",
+  "id": "2026-12-14",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261214 期",
+  "dateline": [
+    "**2026 年 12 月 14 日**　星期一",
+    "北京时间（UTC+8）",
+    "本版收录 12-13 08:00 至 12-14 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "数学教授 Abhishek Saha 评价 OpenAI 约 **150 页**的扩展黎曼猜想证明：依赖 AI 生成的另两篇论文，是不同于人类数论传统的全新理论，像「超人类 AI 营造的迷幻梦境」。",
+    "科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 **500 篇**的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》；Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。",
+    "据 Fortune 报道，OpenAI 已将 Jony Ive 设计硬件的首次公开亮相推迟到 **2027 年**，放弃原定 2026 年的目标，这是今年第二次延期；报道称设计至少自 7 月起已定稿，延期更可能源于供应链与算力。"
+  ],
+  "lead": {
+    "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+    "paragraphs": [
+      "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+      "科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。",
+      "据 Fortune 报道，OpenAI 已将 Jony Ive 设计硬件的首次公开亮相推迟到 2027 年，放弃原定 2026 年的目标。这是 OpenAI 硬件计划今年第二次延期：2 月 Peter Welinder 的宣誓法庭陈述已排除 2027 年 2 月底前向客户发货的可能。报道称设计至少自 7 月起就已定稿，延期更可能源于供应链与算力，而非工业设计。"
+    ],
+    "source": "来源：The Decoder：AI News · IT之家·人工智能 · Rohan Paul",
+    "kicker": "行业动态 · 数学证明与科研诚信",
+    "deck": "OpenAI 发布 12 篇数学论文，其中约 **150 页**的扩展黎曼猜想证明被数学教授评为「超人类 AI 营造的迷幻梦境」；同日 Blacklight 称在百万篇论文里筛出 **500 篇**数据可用随机数生成器复刻，OpenAI 首款 Jony Ive 硬件则推迟到 **2027 年**。",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": ".pptx 直出",
+          "text": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：演示者向 Messages 请求中加入 Skills 并索要幻灯片，请求可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills，以及用户自行上传的 Skills，都能在请求中加载。"
+        },
+        {
+          "title": "价格不变",
+          "text": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens；同期给出的 Terminal-Bench 4.1 成绩为 67.3%。"
+        },
+        {
+          "title": "小数点后 14 位",
+          "text": "Blacklight 筛查的一篇 2026 年《PLOS ONE》论文，数据仅用种子值 42 便精确重现到小数点后 14 位。500 篇可疑论文中，168 篇发表于《自然·通讯》、20 篇发表于《自然》。"
+        },
+        {
+          "title": "第二次延期",
+          "text": "今年 2 月，Peter Welinder 的宣誓法庭陈述已排除 OpenAI 在 2027 年 2 月底前向客户发货硬件的可能；报道称设计至少自 7 月起就已定稿，延期更可能源于供应链与算力，而非工业设计。"
+        }
+      ],
+      "more": "本期共 5 条，见 02–05 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+          "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+          "source": "Ado Kukic",
+          "body": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+          "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+          "source": "The Decoder：AI News",
+          "body": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "今日看点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据",
+          "url": "https://aihot.news/items/azki8ksl70qxpdm7ubld5bfr6",
+          "source": "IT之家·人工智能",
+          "body": "科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。"
+        },
+        {
+          "title": "OpenAI 首款 Jony Ive 硬件亮相推迟至 2027 年",
+          "url": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
+          "source": "Rohan Paul",
+          "body": "据 Fortune 报道，OpenAI 已将 Jony Ive 设计硬件的首次公开亮相推迟到 2027 年，放弃原定 2026 年的目标。这是 OpenAI 硬件计划今年第二次延期：2 月 Peter Welinder 的宣誓法庭陈述已排除 2027 年 2 月底前向客户发货的可能。报道称设计至少自 7 月起就已定稿，延期更可能源于供应链与算力，而非工业设计。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+          "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+          "source": "MarkTechPost",
+          "date": "12-13 11:17",
+          "body": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-14），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-13 08:00 至 12-14 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
