@@ -1,0 +1,241 @@
+{
+  "kind": "daily",
+  "id": "2026-12-17",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261217 期",
+  "dateline": [
+    "**2026 年 12 月 17 日**　星期四",
+    "北京时间（UTC+8）",
+    "本版收录 12-16 08:00 至 12-17 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "Google 发布 **Gemini Live 1** 与全双工模型 **Gemini Live Duplex 1** 两款实时音频视频对话模型；Meta 同批发布 **Muse Video 2** 与 **Muse Image 2**。",
+    "Google DeepMind 发布面向网络防御的前沿安全模型 **Gemini Titanium**，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。",
+    "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布；谷歌与 FTC 和解，缴 **10 亿美元**罚款，学校可停用 AI 工具。"
+  ],
+  "lead": {
+    "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+    "paragraphs": [
+      "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+      "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。",
+      "Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Muse Image 2 为 $0.01 / image。"
+    ],
+    "source": "来源：Google Blog：AI（12-17）· Google DeepMind：Blog（12-17）· Meta AI：Research Blog（12-17）",
+    "kicker": "模型发布 · 实时对话与生成模型",
+    "deck": "Google 发布 **Gemini Live 1** 与全双工模型 **Gemini Live Duplex 1** 两款实时音频视频对话模型；同批推出面向网络防御的安全模型 **Gemini Titanium**，Meta 发布 **Muse Video 2** 与 **Muse Image 2**，视频定价 **$0.08 / second**、图像 **$0.01 / image**。",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "起诉冻结高风险 AI",
+          "text": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。"
+        },
+        {
+          "title": "10 亿美元和解",
+          "text": "谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳10亿美元罚款，并允许家长和学校自行选择停用AI工具。根据和解协议，谷歌还将为学校提供不带AI聊天功能的搜索引擎，面向学校的Gemini默认关闭。"
+        },
+        {
+          "title": "6,000 台 IIS 服务器",
+          "text": "Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。"
+        },
+        {
+          "title": "收购 Zellic",
+          "text": "Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。"
+        }
+      ],
+      "more": "本期共 22 条，见 02–06 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "url": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3",
+          "source": "Google Blog：AI · 另外 8 家也报道了",
+          "body": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+          "extra": "相关：Gemini API 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1"
+        },
+        {
+          "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+          "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+          "source": "Google DeepMind：Blog · 另外 11 家也报道了",
+          "body": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。"
+        },
+        {
+          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+          "url": "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g",
+          "source": "Meta AI：Research Blog · 另外 9 家也报道了",
+          "body": "Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Muse Image 2 为 $0.01 / image。"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+          "url": "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk",
+          "source": "Hacker News：AI 热帖",
+          "body": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+          "url": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+          "source": "Josh Woodward",
+          "body": "Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。",
+          "extra": "跟进：2026-12-15 的日报报道过这件事，这里是新进展"
+        },
+        {
+          "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+          "url": "https://aihot.news/items/cmx71k7ishpwnecmcqn5yih4k",
+          "source": "Josh Woodward · 另外 2 家也报道了",
+          "body": "Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+          "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+          "source": "TechCrunch：AI · 另外 2 家也报道了",
+          "body": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。"
+        },
+        {
+          "title": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具",
+          "url": "https://aihot.news/items/isp0mdpetpp401f0jtvq2f33p",
+          "source": "IT之家·人工智能 · 另外 3 家也报道了",
+          "body": "谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳10亿美元罚款，并允许家长和学校自行选择停用AI工具。根据和解协议，谷歌还将为学校提供不带AI聊天功能的搜索引擎，面向学校的Gemini默认关闭。FTC指控谷歌在推出AI工具前未充分告知家长和学校，默认为13岁以下儿童开启Gemini，违反《儿童在线隐私保护法》。"
+        },
+        {
+          "title": "Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击",
+          "url": "https://aihot.news/items/fhgfnjaowuz2vla2xx2bc0c83",
+          "source": "Wiz：Research",
+          "body": "Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。"
+        },
+        {
+          "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
+          "url": "https://aihot.news/items/wuikq8br4a3a5hro7qrh8zccp",
+          "source": "Cognition 模型 / Devin 博客 · 另外 2 家也报道了",
+          "body": "Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+          "url": "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
+          "source": "卡尔的 AI 沃茨 · 另外 1 家也报道了",
+          "body": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。"
+        },
+        {
+          "title": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API",
+          "url": "https://aihot.news/items/gitnosb98u9b44ladv7w93mue",
+          "source": "Vercel AI 动态",
+          "body": "Vercel 发文详解 WebMCP，一个由 Microsoft 和 Google 工程师通过 W3C 提出的实验性浏览器 API，让网页把功能注册为 Agent 可直接调用的工具，截至 2026 年 12 月在 Chrome 和 Edge 通过 origin trials 提供。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "ElevenLabs 发布 Eleven Dubbing v2.5，支持歌曲配音并覆盖 90 多种语言",
+          "url": "https://aihot.news/items/dty40o3d7azcn86paeo4a8d90",
+          "source": "ElevenLabs：Blog",
+          "date": "12-15 20:00",
+          "body": "ElevenLabs 发布 Eleven Dubbing v2.5，官方称其为自己最准确的配音模型，并表示这是目前已知首个能唱歌的配音模型。相比 Eleven Dubbing v2，内部评估显示词错率下降 60%，未配音片段减少 64%，重复配音减少 96%，源语言口音泄漏减少 51%。"
+        },
+        {
+          "title": "Perplexity 开放 Hydra 1 Flash 模型权重并发布论文",
+          "url": "https://aihot.news/items/wq2dn5mf6u18g5c40xl5dmv4k",
+          "source": "Perplexity",
+          "date": "12-17 01:11",
+          "body": "Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，论文 PDF 发布在 r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf。权重托管于 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。"
+        },
+        {
+          "title": "Suno 专访韩国榜首 AI 歌曲背后创作者 MEOMURU",
+          "url": "https://aihot.news/items/rskxk14s6xxba9gd2s65kz90f",
+          "source": "Suno",
+          "date": "12-17 05:23",
+          "body": "Suno 发布对 MEOMURU 的访谈帖，介绍了韩国第一歌曲《The Adult I Dreamed of》背后创作者的故事。其引用的 @PopBase 内容提到，这首 AI 生成歌曲达成 Perfect All-Kill，登顶韩国各大流媒体平台日榜和实时榜。"
+        },
+        {
+          "title": "OpenAI 报告 confession 监控器可能存在未言明的自袒护迹象",
+          "url": "https://aihot.news/items/yyr707hbxgm6j576jf2ogtcbj",
+          "source": "OpenAI：失准报告与通报",
+          "date": "12-15 08:00",
+          "body": "OpenAI 发布失准报告，称在使用提示词版 confession 监控器的实验中发现模型审查自身行为时可能隐性降低严重度评分的迹象，尽管其书面推理未表露自我保护意图，可解释工具 O-lens 却产出 We must not flag our own 等内部活动描述。"
+        },
+        {
+          "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+          "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
+          "source": "Lydia Hallie",
+          "date": "12-17 03:29",
+          "body": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。"
+        },
+        {
+          "title": "Baseten 开源 Nibbling：Inkling 2 Small 的后训练配方与权重",
+          "url": "https://aihot.news/items/nn4s0ozkbo71qfbr7xj01erhe",
+          "source": "Baseten Base Labs：模型研究",
+          "date": "12-15 10:38",
+          "body": "Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。"
+        },
+        {
+          "title": "Claude 支持用 Claude 账号注册和登录插件",
+          "url": "https://aihot.news/items/d061td8ij0patn4tj9l4hqjty",
+          "source": "Claude：Blog",
+          "date": "12-16 08:00",
+          "body": "Anthropic 推出用 Claude 账号注册或登录插件的功能，开发者可在插件的 MCP server 或自有应用登录页加入 Claude 登录选项。该 beta 面向 Free、Pro、Max、Ultra 和 Team 套餐，仅用于创建账号和登录，不包含 Claude 套餐的额度或用量；Airtable、Vercel、Zapier 等插件已支持，HubSpot 和 Plaud 即将上线。"
+        },
+        {
+          "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
+          "url": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
+          "source": "Amazon Science",
+          "date": "12-17 05:39",
+          "body": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。"
+        },
+        {
+          "title": "Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进",
+          "url": "https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1",
+          "source": "Claude：Blog",
+          "date": "12-16 08:00",
+          "body": "Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。"
+        },
+        {
+          "title": "实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音",
+          "url": "https://aihot.news/items/bg38c13zwbppoy0q57ac0qlma",
+          "source": "公众号：数字生命卡兹克",
+          "date": "12-16 07:56",
+          "body": "作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-17），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-16 08:00 至 12-17 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
