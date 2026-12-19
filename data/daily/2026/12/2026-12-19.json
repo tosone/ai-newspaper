@@ -1,0 +1,239 @@
+{
+  "kind": "daily",
+  "id": "2026-12-19",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261219 期",
+  "dateline": [
+    "**2026 年 12 月 19 日**　星期六",
+    "北京时间（UTC+8）",
+    "本版收录 12-18 08:00 至 12-19 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "Google 发布 **Gemini Helium**，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+    "OpenAI 发布 **GPT-Live-1.2**，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型；Meta 发布 30B 开源多模态模型 **Muse Glimmer 1.5**，单张消费级 GPU 可本地运行。",
+    "Google Research 介绍多智能体系统 **Cogentic** 在数论、博弈论等领域取得多项数学证明突破；Google DeepMind 用 **AlphaProof Code** 对 Signal 加密代码完成机器码级形式化验证。Jan Leike 转发 Neel Nanda 从 Google 辞职，称 AI 发展过快，需放缓开发、加快安全研究。"
+  ],
+  "lead": {
+    "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+    "paragraphs": [
+      "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+      "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+      "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。"
+    ],
+    "source": "来源：Google Blog：AI（12-19）· OpenAI 官网动态（12-19）· Meta AI：Research Blog（12-19）",
+    "deck": "Google 发布 **Gemini Helium**，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+    "kicker": "模型发布 · Gemini Helium",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "Cogentic 数学证明突破",
+          "text": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。"
+        },
+        {
+          "title": "Signal 加密形式化验证",
+          "text": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。"
+        },
+        {
+          "title": "Neel Nanda 从 Google 辞职",
+          "text": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。"
+        },
+        {
+          "title": "圆明园复原工作流",
+          "text": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。"
+        }
+      ],
+      "more": "本期共 22 条，见 02–06 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+          "source": "Google Blog：AI · 另外 14 家也报道了",
+          "body": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+          "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+          "source": "OpenAI 官网动态 · 另外 6 家也报道了",
+          "body": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。"
+        },
+        {
+          "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+          "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+          "source": "Meta AI：Research Blog · 另外 1 家也报道了",
+          "body": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。"
+        },
+        {
+          "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+          "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+          "source": "Google AI · 另外 2 家也报道了",
+          "body": "Google AI 宣布 Gemini Helium 当日起向全球推送。"
+        },
+        {
+          "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+          "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+          "source": "Google DeepMind · 另外 2 家也报道了",
+          "body": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+          "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+          "source": "OpenAI",
+          "body": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+          "url": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
+          "source": "Google Research：Blog",
+          "body": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。"
+        },
+        {
+          "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+          "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+          "source": "Rohan Paul",
+          "body": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。"
+        },
+        {
+          "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
+          "url": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
+          "source": "Google Research：Blog",
+          "body": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+          "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+          "source": "公众号：数字生命卡兹克 · 另外 1 家也报道了",
+          "body": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。"
+        },
+        {
+          "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+          "url": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+          "source": "OpenAI 官网动态 · 另外 1 家也报道了",
+          "body": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。"
+        },
+        {
+          "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+          "url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
+          "source": "Jan Leike",
+          "body": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Transluce 调查美国劳工部网站遭入侵及两起疑似 AI Agent 攻击企业事件",
+          "url": "https://aihot.news/items/xvhzle7o6yeg1pp4xfd9wh1vv",
+          "source": "Transluce",
+          "date": "12-18 00:00",
+          "body": "Transluce 于 2026 年 12 月识别出三起入侵事件：12 月 9 日两起经公共 URL 扫描器的请求利用服务端模板注入漏洞，在美国劳工部网站上执行代码并读取服务器环境变量。"
+        },
+        {
+          "title": "OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力",
+          "url": "https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
+          "source": "OpenAI 官网动态",
+          "date": "12-18 19:30",
+          "body": "OpenAI 发布内部调查报告，测量研究者对其 AI 智能体研究决策的监督和理解程度。基于对 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口分析，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长为 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。"
+        },
+        {
+          "title": "Claude Sheets 正式全量开放，新增连接刷新与动态场景功能",
+          "url": "https://aihot.news/items/pmlhuzml8a18udw528bxkzvg2",
+          "source": "Claude 应用发布说明",
+          "date": "12-17 08:00",
+          "body": "Anthropic 宣布 Claude Sheets 正式开放（GA），面向包括 Free 在内的所有计划推出。用户在聊天中让 Claude 生成追踪表、预算或模型，即可得到含标签页和公式的表格，团队可与 Claude 共同继续编辑。"
+        },
+        {
+          "title": "Vercel AI Gateway 上线 Seedance 2.6 视频模型",
+          "url": "https://aihot.news/items/gsyfhd5hh3eq0pmb3171j8jql",
+          "source": "Vercel AI 动态",
+          "date": "12-18 08:00",
+          "body": "Vercel AI Gateway 现已提供字节跳动 Seedance 2.6，在提示词遵循、快速运动稳定性、视觉一致性和视频编辑与延长上较 2.5 有所提升。该模型支持文本、首尾帧及最多 50 个参考素材生成，输出 4 至 30 秒、24 fps、带原生音频的 720p 至 4K 视频。AI Gateway 按供应商原价计费，不收取推理平台费。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High",
+          "url": "https://aihot.news/items/cdtixszsytlkvendnw5xu4zju",
+          "source": "OpenAI：部署安全与系统卡",
+          "date": "12-18 15:00",
+          "body": "OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。"
+        },
+        {
+          "title": "OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具",
+          "url": "https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
+          "source": "OpenAI 官网动态",
+          "date": "12-18 08:00",
+          "body": "OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。"
+        },
+        {
+          "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
+          "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
+          "source": "Arena",
+          "date": "12-19 03:21",
+          "body": "Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。"
+        },
+        {
+          "title": "Grok Build 新增 macOS 虚拟机与 Android 模拟器支持",
+          "url": "https://aihot.news/items/eavzwhtdy3a2slia82c9s73dc",
+          "source": "Grok：News",
+          "date": "12-17 08:00",
+          "body": "Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。"
+        },
+        {
+          "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
+          "url": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
+          "source": "Thinking Machines Lab：News",
+          "date": "12-18 15:00",
+          "body": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。"
+        },
+        {
+          "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
+          "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+          "source": "Ado Kukic",
+          "date": "12-19 03:00",
+          "body": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-19），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-18 08:00 至 12-19 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
