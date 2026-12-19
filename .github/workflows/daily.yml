@@ -9,7 +9,7 @@ name: Daily AI newspaper
 #   2. 安静日：接口 200，但正文只有「导语：今日安静，无大事发生」，没有任何【栏目】
 on:
   schedule:
-    - cron: '0 1 * * *' # 01:00 UTC = 09:00 北京
+    - cron: '30 0 * * *' # 00:30 UTC = 08:30 北京
   workflow_dispatch:
     inputs:
       date:
