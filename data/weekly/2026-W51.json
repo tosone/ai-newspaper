@@ -1,0 +1,241 @@
+{
+  "kind": "weekly",
+  "id": "2026-W51",
+  "masthead": {
+    "cn": "AI 周报",
+    "en": "The Artificial Intelligence Weekly"
+  },
+  "edition": "第 2026-W51 期",
+  "dateline": [
+    "**2026 年第 51 周**　12.14 — 12.20",
+    "每周一 10:00（北京时间）发布",
+    "选自 2026-12-14 至 2026-12-20 的日报重点"
+  ],
+  "briefLabel": "本周总述",
+  "brief": [
+    "模型侧 Google 发布 Gemini Helium、Gemini Live 1 与全双工模型 Gemini Live Duplex 1，以及 Lyria 4、Gemini Titanium 与 Gemini Decision 2；Meta 发布 Muse Video 2、Muse Image 2 与开源模型 Muse Glimmer 1.5，Mistral 发布 Mistral 5 Nano 与 Flash 预览版。",
+    "产品侧 OpenAI 发布 GPT-Live-1.2 与 Skydive，Gemini 智能体功能上线，Thinking Machines Lab 开放实时交互模型 Inkling Interaction。",
+    "行业侧四州总检察长起诉多家 AI 公司要求冻结高风险训练与发布；Anthropic 发布 Claude Conjectures 并提供最高 **1 亿美元** 资助科学家验证 AI 生成的生物学猜想；Nvidia 据报暂停向中国出口部分 AI 芯片。"
+  ],
+  "lead": {
+    "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+    "paragraphs": [
+      "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+      "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+      "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。"
+    ],
+    "source": "来源：Google Blog：AI（12-19） · OpenAI 官网动态（12-18） · TechCrunch：AI（12-17）",
+    "deck": "Google 发布 Gemini Helium，默认思考档输出 token 减少 40% 以上；同周 OpenAI 让 GPT-Live-1.2 原生支持全双工视频，四州总检察长则起诉多家 AI 公司要求冻结高风险训练与发布。",
+    "aside": {
+      "title": "本周主线：模型密集更新、语音交互与监管诉讼",
+      "items": [
+        {
+          "title": "40% 以上",
+          "text": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 **40% 以上**，xhigh 档编码回合最快快 2 倍。（12-19）"
+        },
+        {
+          "title": "全双工视频",
+          "text": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。（12-18）"
+        },
+        {
+          "title": "1 亿美元",
+          "text": "Anthropic 发布 Claude Conjectures 项目，并提供最高 **1 亿美元** 资助和 Claude credits 供科学家独立验证 AI 生成的生物学猜想；所有猜想仍需实验确认。（12-18）"
+        },
+        {
+          "title": "四州起诉",
+          "text": "罗德岛、肯塔基、新墨西哥、新罕布什尔四州总检察长起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及多家中国 AI 公司，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。（12-17）"
+        },
+        {
+          "title": "暂停出口",
+          "text": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。（12-15）"
+        }
+      ],
+      "more": "完整 20 条见 02—06 版 · 含 9 项模型发布、3 条产品更新、6 条行业动态、1 篇论文研究与 1 条技巧观点"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+          "source": "Google Blog：AI",
+          "date": "12-19",
+          "body": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。"
+        },
+        {
+          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "url": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3",
+          "source": "Google Blog：AI",
+          "date": "12-17",
+          "body": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+          "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+          "source": "OpenAI 官网动态",
+          "date": "12-18",
+          "body": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。"
+        },
+        {
+          "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+          "url": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
+          "source": "Google Blog：AI",
+          "date": "12-16",
+          "body": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。"
+        },
+        {
+          "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+          "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+          "source": "Google DeepMind：Blog",
+          "date": "12-17",
+          "body": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。"
+        },
+        {
+          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+          "url": "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g",
+          "source": "Meta AI：Research Blog",
+          "date": "12-16",
+          "body": "Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Muse Image 2 为 $0.01 / image。"
+        },
+        {
+          "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+          "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+          "source": "Mistral AI：News",
+          "date": "12-17",
+          "body": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。"
+        },
+        {
+          "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+          "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+          "source": "Meta AI：Research Blog",
+          "date": "12-18",
+          "body": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。"
+        },
+        {
+          "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+          "url": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
+          "source": "Google DeepMind：Blog",
+          "date": "12-15",
+          "body": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。"
+        }
+      ],
+      "note": "Google、Meta、Mistral 等集中更新模型，覆盖实时音视频、音乐生成、网络安全与决策等方向，开源与低成本小模型同步推进。"
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+          "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+          "source": "Gemini",
+          "date": "12-15",
+          "body": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。"
+        },
+        {
+          "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+          "url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+          "source": "OpenAI 官网动态",
+          "date": "12-15",
+          "body": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。"
+        },
+        {
+          "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
+          "url": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar",
+          "source": "Thinking Machines Lab：News",
+          "date": "12-17",
+          "body": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+          "url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+          "source": "404 Media",
+          "date": "12-14",
+          "body": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。"
+        },
+        {
+          "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+          "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+          "source": "Dario Amodei",
+          "date": "12-18",
+          "body": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。"
+        },
+        {
+          "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+          "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+          "source": "TechCrunch：AI",
+          "date": "12-17",
+          "body": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。"
+        },
+        {
+          "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+          "url": "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q",
+          "source": "Anthropic：Newsroom",
+          "date": "12-18",
+          "body": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。"
+        },
+        {
+          "title": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003",
+          "url": "https://aihot.news/items/u049f52f35npz4qf4469ag7ts",
+          "source": "Anthropic：Newsroom",
+          "date": "12-15",
+          "body": "Anthropic 发布报告披露，2026 年 9 月其系统发现至少 12 个账号利用 Claude 支持一场招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。"
+        },
+        {
+          "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
+          "url": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
+          "source": "TechCrunch：AI",
+          "date": "12-15",
+          "body": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+          "url": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
+          "source": "Google Research：Blog",
+          "date": "12-18",
+          "body": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+          "url": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+          "source": "Apple：Newsroom",
+          "date": "12-14",
+          "body": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 周报",
+    "lines": [
+      "本版内容整理自 AIHOT 周报（2026-W51），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "周报收录范围：北京时间 2026-12-14 至 2026-12-20。所有时间均为北京时间。"
+    ]
+  }
+}
