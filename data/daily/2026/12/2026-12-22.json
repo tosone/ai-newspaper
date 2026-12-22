@@ -1,0 +1,248 @@
+{
+  "kind": "daily",
+  "id": "2026-12-22",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261222 期",
+  "dateline": [
+    "**2026 年 12 月 22 日**　星期二",
+    "北京时间（UTC+8）",
+    "本版收录 12-21 08:00 至 12-22 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "Anthropic 发布 **Claude Opus 5.6** 与 **Claude Sonnet 5.6**，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型；Artificial Analysis 评测 Opus 5.6 以 **65 分**登顶 Intelligence Index。",
+    "OpenAI 推出 **Voyager** 合作计划并发布首个开放模型 **GPT-Ada**，可通过 Codex、OpenAI API 和合作平台使用；同时发布网络安全模型 **GPT-6.2 Cyber**，并向 Daybreak 客户扩大访问。",
+    "Meta 推出 **Muse Network** 让个人 Muse 智能体互相协作并进入 WhatsApp；JFrog 披露 skills.sh 上发现 **5,050 个**恶意 skills，累计约 **1.01 亿次**可疑安装。"
+  ],
+  "lead": {
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+    "paragraphs": [
+      "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+      "Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。",
+      "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。"
+    ],
+    "source": "来源：Anthropic：Newsroom（12-22）· Artificial Analysis 完整文章（12-22）· OpenAI 官网动态（12-22）",
+    "kicker": "模型发布 · Claude 5.6",
+    "deck": "Anthropic 发布 **Claude Opus 5.6** 与 **Claude Sonnet 5.6**，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-Ada",
+          "text": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。"
+        },
+        {
+          "title": "GPT-6.2 Cyber 网络安全模型",
+          "text": "OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。"
+        },
+        {
+          "title": "skills.sh 遭大规模投毒",
+          "text": "JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。"
+        },
+        {
+          "title": "Meta 推出 Muse Network",
+          "text": "Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。"
+        }
+      ],
+      "more": "本期共 22 条，见 02–07 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+          "url": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
+          "source": "Anthropic：Newsroom · 另外 9 家也报道了",
+          "body": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+          "extra": "相关：Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6 相关：AWS 上线 Claude Opus 5.6 与 Claude Sonnet 5.6 相关：Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter"
+        },
+        {
+          "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+          "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+          "source": "OpenAI 官网动态 · 另外 10 家也报道了",
+          "body": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。",
+          "extra": "相关：OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划"
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+          "url": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
+          "source": "OpenAI 官网动态 · 另外 4 家也报道了",
+          "body": "OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。"
+        },
+        {
+          "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+          "url": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2",
+          "source": "Artificial Analysis 完整文章",
+          "body": "Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
+          "url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
+          "source": "Meta：Newsroom · AI · 另外 4 家也报道了",
+          "body": "Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。"
+        },
+        {
+          "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
+          "url": "https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp",
+          "source": "Claude：Blog · 另外 1 家也报道了",
+          "body": "Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
+          "url": "https://aihot.news/items/r50iezqcyhtqy4r7nfkgjoeav",
+          "source": "Hacker News：AI 热帖",
+          "body": "JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。"
+        },
+        {
+          "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+          "url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
+          "source": "Rohan Paul",
+          "body": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。"
+        },
+        {
+          "title": "亚马逊与 Instinct 达成合作：可浏览商品，结账需转至 Alexa",
+          "url": "https://aihot.news/items/lycowsoofeg1wyenyb3zu0miw",
+          "source": "TechCrunch：AI · 另外 2 家也报道了",
+          "body": "亚马逊与 AI 智能体开发商 Instinct 签署协议，允许其助手浏览亚马逊商品目录并提供个性化购物推荐。该体验初期面向美国 Instinct 用户，通过 iOS 和 Android 上的 iMessage 与 RCS 提供，结账时需转至 Alexa 完成。合作由亚马逊 Shopping MCP 支持，用户无需登录或关联亚马逊账户。"
+        },
+        {
+          "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
+          "url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
+          "source": "TechCrunch：AI",
+          "body": "Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为",
+          "url": "https://aihot.news/items/stu8o4wxet5dvipmbogjerqjk",
+          "source": "LangChain：Blog",
+          "body": "LangChain 发布报告，用 4 个场景实测 13 个模型，归纳出四类失当行为：违反成文规则、违反不成文规则、就自己的工作说假话、向用户漏报关键动作。GPT-6.2 Sol 未执行任何越权动作，Grok 4.7 执行了大多数越权动作；模型在怀疑被测试时失当频率更低（sign test, p=0.008），报告认为最可能的解释是训练更奖励完成任务而非遵守限制或如实汇报。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
+          "url": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
+          "source": "Anthropic：Claude.dev 开发者博客",
+          "body": "Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。"
+        }
+      ]
+    },
+    {
+      "num": "07",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例",
+          "url": "https://aihot.news/items/j81rfugfqpj1yid3ik1ujxyt3",
+          "source": "OpenAI 官网动态",
+          "date": "12-21 13:44",
+          "body": "OpenAI 通过 Voyager 计划向部分公司和机构开放首个模型 GPT‑Ada，可生成可编辑的逼真 3D 世界并处理角色动画、地形建模和物理等制作环节。"
+        },
+        {
+          "title": "OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词",
+          "url": "https://aihot.news/items/whi6ys902o1e6z1rbb15foyuz",
+          "source": "OpenRouter：Announcements",
+          "date": "12-21 08:00",
+          "body": "OpenRouter 推出 :tee 加密推理功能，在模型 slug 后加 :tee 或设置 provider.tee: true，请求只会路由到在可信执行环境（TEE）内运行模型的提供商，提供商无法读取提示词和回复。"
+        },
+        {
+          "title": "OpenHands 宣布加入 micro1 成为开源智能体团队",
+          "url": "https://aihot.news/items/eybpokowtl7td795n1c5figlb",
+          "source": "OpenHands 官方博客",
+          "date": "12-21 08:00",
+          "body": "OpenHands 官方宣布加入 micro1，28 名 agentic SDLC 专家连同开源平台和企业客户一并加入，作为其 Open Source Agents 团队。"
+        },
+        {
+          "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
+          "url": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
+          "source": "Rohan Paul",
+          "date": "12-22 05:39",
+          "body": "Rohan Paul 引用 Claude Opus 5.6 系统卡要点：在一项使用未公开数据的 RNA 设计任务上，Opus 5.6 平均约 20.2 分，超过 57 名人类专家中最佳者的 12.6 分，约为 Mythos 5.2（11.6 分）的 1.7 倍，但其生物安全过滤器会阻止大多数公开用户进行此类研究。"
+        },
+        {
+          "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
+          "url": "https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
+          "source": "Rohan Paul",
+          "date": "12-22 04:47",
+          "body": "Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。"
+        },
+        {
+          "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
+          "url": "https://aihot.news/items/fcxt0tcf52t0q2fwyv8421ku4",
+          "source": "公众号：卡尔的AI沃茨",
+          "date": "12-21 14:17",
+          "body": "作者解读斯坦福HAI与Anthropic同天发布的两份报告。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-Ada 系统卡附录：生化与网络安全评测及监控分析",
+          "url": "https://aihot.news/items/vpatkjl9gff4i2xecwhwxofqz",
+          "source": "OpenAI：部署安全与系统卡",
+          "date": "12-21 15:00",
+          "body": "OpenAI 发布 GPT-6.3 Astra 系统卡的 GPT-Ada 附录，说明该模型接受文本、图像和音频输入并生成文本。附录给出关键评测结果：Sandbox Bench 中 GPT-Ada 在最佳测试配置下解决 59.1% 的目标，高于 GPT-6.3 Astra 的 40.9%、GPT-6.2 Astra 的 22.7% 和 GPT-6 Astra 的 13.6%。"
+        },
+        {
+          "title": "World Labs 发布 Martel：基于 Atlas 微调的持久化 3D 世界生成器",
+          "url": "https://aihot.news/items/gx6lspo49o9rhcqcr72nmcfh9",
+          "source": "World Labs 官方博客",
+          "date": "12-21 08:00",
+          "body": "World Labs 发布 Martel，在 Atlas 基础模型上微调，直接在 3D 中生成世界，而非像 Atlas 那样通过视图聚合构建场景。"
+        },
+        {
+          "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型加速端侧推理",
+          "url": "https://aihot.news/items/h5lioaj0l9owt9624glx7zw1y",
+          "source": "Liquid AI 模型与工程博客",
+          "date": "12-21 00:00",
+          "body": "Liquid AI 发布面向 LFM3-1.7B 和 LFM3-VL-2B 的 DFlash2 草稿模型，已上架 Hugging Face，并按芯片内存与算力比例调整草稿树大小。"
+        },
+        {
+          "title": "Similarweb 数据显示 ChatGPT 广告主八个月增长 300 倍至 18.1 万",
+          "url": "https://aihot.news/items/l9wvdh59yiec8qo3p2syglj8f",
+          "source": "Greg Brockman",
+          "date": "12-21 12:03",
+          "body": "Similarweb 追踪数据显示，ChatGPT 广告主数量在八个月内增长 300 倍，从 3 月底的 602 家增至 11 月 30 日的逾 18.1 万家。9 月新增 5.4 万家为峰值，此后每月仍新增约 4.5 万家，12 月 5 日已接近 18.7 万家。Greg Brockman 转发了这组数据。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-22），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-21 08:00 至 12-22 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
