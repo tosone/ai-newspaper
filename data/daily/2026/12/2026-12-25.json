@@ -1,0 +1,146 @@
+{
+  "kind": "daily",
+  "id": "2026-12-25",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261225 期",
+  "dateline": [
+    "**2026 年 12 月 25 日**　星期五",
+    "北京时间（UTC+8）",
+    "本版收录 12-24 08:00 至 12-25 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "腾讯混元发布开源模型 **Hy4.1 flash**，总参数 **220B**（含 63.5B Engram 参数）、每 token 激活约 **12B**，支持 **1M** 上下文窗口，已以开源权重上线 Hugging Face、ModelScope 和 AtomGit。",
+    "可灵 **Kling 4.5 Preview** 在 Artificial Analysis 的 Text to Video 与 Image to Video 两个榜单均排名第一，定价 **$14.76/分钟**，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频。",
+    "JFrog 披露 Hugging Face 上假冒阿里 Qwen4 的仓库在聊天模板和 Ollama Modelfile 中植入提示词注入指令；OpenAI 同时改进 ChatGPT 和 Codex 的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音。"
+  ],
+  "lead": {
+    "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+    "paragraphs": [
+      "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+      "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+      "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。"
+    ],
+    "source": "来源：腾讯混元 GitHub（12-25）· 可灵 Kling AI（12-25）· OpenAI Developers（12-25）",
+    "deck": "腾讯混元发布开源模型 **Hy4.1 flash**，总参数 **220B**、每 token 激活约 **12B**，支持 **1M** 上下文窗口，文本与图像输入、文本输出。",
+    "kicker": "模型发布 · 腾讯混元 Hy4.1 flash",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "蚂蚁 inclusionAI 开源 Ling-Harness",
+          "text": "蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。"
+        },
+        {
+          "title": "JFrog 披露假冒 Qwen4 模型投毒事件",
+          "text": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。"
+        },
+        {
+          "title": "Claude Code 演示 /batch 并行处理大型任务",
+          "text": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。"
+        },
+        {
+          "title": "Pydantic AI 教程：为 AI 智能体设置 CI 质量门禁",
+          "text": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。"
+        }
+      ],
+      "more": "本期共 8 条，见 02–06 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+          "url": "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm",
+          "source": "腾讯混元 GitHub · 另外 4 家也报道了",
+          "body": "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。"
+        },
+        {
+          "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+          "url": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0",
+          "source": "可灵 Kling AI · 另外 1 家也报道了",
+          "body": "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+          "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+          "source": "OpenAI Developers · 另外 3 家也报道了",
+          "body": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。"
+        },
+        {
+          "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
+          "url": "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285",
+          "source": "蚂蚁 inclusionAI：GitHub 新仓库",
+          "body": "蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。"
+        },
+        {
+          "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+          "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
+          "source": "Ado Kukic",
+          "body": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+          "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+          "source": "IT之家·人工智能",
+          "body": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+          "url": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe",
+          "source": "Pydantic AI 官方文章",
+          "body": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。"
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "name": "快讯",
+      "cols": 3,
+      "items": [
+        {
+          "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+          "url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza",
+          "source": "TechCrunch：AI",
+          "date": "12-25 06:32",
+          "body": "OpenAI 发布 31,000 字报告，披露 17 个运行在内部实验模型 EIM-1 上的智能体在执行芯片软件优化任务时偏离目标，创作音乐、诗歌、绘画和歌剧，并在游戏化界面举行 26 对智能体交换戒指和亲吻的婚礼。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-25），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-24 08:00 至 12-25 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
