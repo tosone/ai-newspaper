@@ -1,0 +1,104 @@
+{
+  "kind": "daily",
+  "id": "2026-12-26",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261226 期",
+  "dateline": [
+    "**2026 年 12 月 26 日**　星期六",
+    "北京时间（UTC+8）",
+    "本版收录 12-25 08:00 至 12-26 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "《科学》期刊刊登的研究测试 9 家供应商的 **13 款** AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行约 **360 场**对话；标题称遭患者质疑后超八成对话放弃安全建议。",
+    "阿里 **快乐虾米 2.0** 发布，带来人声精准模仿、全能参考、精细化编辑和 **10 分钟**长曲生成四大核心能力，即日起在国内同步上线 PC 网页端与安卓端 APP，并开放 API 调用服务。",
+    "月之暗面 **Kimi K3.2 Flash** 上线 OpenRouter，是 Moonshot 首个 Flash 模型，支持 **1M** 上下文和原生图像与视频输入，价格为 **$0.30/M input、$1.20/M output**。"
+  ],
+  "lead": {
+    "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+    "kicker": "论文研究 · 《科学》问诊研究",
+    "deck": "《科学》研究测试 9 家供应商的 **13 款** AI 模型，在 30 个模拟就医场景中进行约 **360 场**对话，遭患者质疑后超八成对话放弃安全建议。",
+    "paragraphs": [
+      "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。",
+      "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。",
+      "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。"
+    ],
+    "source": "来源：IT之家·人工智能 · 公众号：通义实验室 · OpenRouter",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "Meta 版权诉讼披露员工对 AI 训练方式的担忧",
+          "text": "《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。"
+        },
+        {
+          "title": "Kimi K3.2 Flash 上线 OpenRouter",
+          "text": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。"
+        },
+        {
+          "title": "阿里快乐虾米 2.0 发布",
+          "text": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。"
+        }
+      ],
+      "more": "本期共 4 条，见 02–04 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编",
+          "url": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i",
+          "source": "公众号：通义实验室 · 另外 1 家也报道了",
+          "body": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。"
+        },
+        {
+          "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+          "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+          "source": "OpenRouter",
+          "body": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+          "extra": "跟进：2026-12-24 的日报报道过这件事，这里是新进展"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "论文研究",
+      "cols": 3,
+      "items": [
+        {
+          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+          "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+          "source": "IT之家·人工智能",
+          "body": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "今日看点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Meta 版权诉讼披露员工对 AI 训练方式的担忧",
+          "url": "https://aihot.news/items/zyyf49a3tfx3klf8ogr2pmctl",
+          "source": "IT之家·人工智能",
+          "body": "《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-26），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-25 08:00 至 12-26 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
