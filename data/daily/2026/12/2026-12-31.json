@@ -1,0 +1,117 @@
+{
+  "kind": "daily",
+  "id": "2026-12-31",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20261231 期",
+  "dateline": [
+    "**2026 年 12 月 31 日**　星期四",
+    "北京时间（UTC+8）",
+    "本版收录 12-30 08:00 至 12-31 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑）。",
+    "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构。",
+    "据纽约时报报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款。"
+  ],
+  "lead": {
+    "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+    "kicker": "模型发布/更新 · 阿里 Qwen 发布 Qwen-Image-3.5",
+    "deck": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑，可承受超过 **一百轮** 编辑仍保持像素级一致（演示中最高达 **500 次** 换装编辑）。",
+    "paragraphs": [
+      "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+      "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。",
+      "Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权若发生泄露，对前沿模型追赶时间与稳态差距的影响。文章估计美国前沿训练约需 3e26 FLOPs，中国开发者合计算力约为最富算力美国开发者的 40%；在高严重度情景下追赶时间仅需数月且几乎无稳态滞后，仅靠口头泄露时追赶增加约三个月、稳态滞后约一个月。"
+    ],
+    "source": "来源：Qwen 官方博客（12-31）· The Decoder：AI News（12-31）· Redwood Research：Blog（12-31）",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+          "text": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。"
+        },
+        {
+          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+          "text": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。"
+        },
+        {
+          "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+          "text": "Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。"
+        }
+      ],
+      "more": "本期共 6 条，见 02–04 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+          "url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
+          "source": "Qwen 官方博客 · 另外 7 家也报道了",
+          "body": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+          "extra": "相关：Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室 相关：Qwen-Image-3.5 在 Artificial Analysis 图像编辑榜单升至第 5"
+        },
+        {
+          "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+          "url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
+          "source": "公众号：面壁智能 · 另外 2 家也报道了",
+          "body": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。"
+        },
+        {
+          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+          "url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
+          "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "body": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。"
+        },
+        {
+          "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+          "url": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim",
+          "source": "Fireworks AI",
+          "body": "Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。",
+          "extra": "跟进：2026-12-26 的日报报道过这件事，这里是新进展"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+          "url": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
+          "source": "The Decoder：AI News · 另外 1 家也报道了",
+          "body": "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
+          "url": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr",
+          "source": "Redwood Research：Blog",
+          "body": "Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权若发生泄露，对前沿模型追赶时间与稳态差距的影响。文章估计美国前沿训练约需 3e26 FLOPs，中国开发者合计算力约为最富算力美国开发者的 40%；在高严重度情景下追赶时间仅需数月且几乎无稳态滞后，仅靠口头泄露时追赶增加约三个月、稳态滞后约一个月。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2026-12-31），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 12-30 08:00 至 12-31 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
