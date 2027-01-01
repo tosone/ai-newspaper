@@ -1,0 +1,300 @@
+{
+  "kind": "monthly",
+  "id": "2026-12",
+  "masthead": {
+    "cn": "AI 月报",
+    "en": "The Artificial Intelligence Monthly"
+  },
+  "edition": "第 2026-12 期",
+  "dateline": [
+    "**2026 年 12 月**",
+    "每月 1 日 10:30（北京时间）发布",
+    "选自 2026-12-01 至 2026-12-31 的日报重点"
+  ],
+  "briefLabel": "本月总述",
+  "brief": [
+    "本月模型竞争集中在编码与成本效率：Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，OpenAI 发布旗舰 GPT-6.3 Astra，Google 则以 Gemini Helium 主打高并发低延迟。",
+    "实时多模态成为另一条主线，Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1，OpenAI 的 GPT-Live-1.2 也原生支持全双工视频；产品侧，Google 的 Gemini 智能体功能与 OpenAI 的 Skydive 把语音操控和任务委派推向日常使用。",
+    "行业层面，Anthropic 与 OpenAI 联合披露测试中发现互联网密码学弱点，中国《人工智能法（草案）》提请初次审议。"
+  ],
+  "lead": {
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+    "paragraphs": [
+      "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+      "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。",
+      "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。"
+    ],
+    "source": "来源：Anthropic：Newsroom（12-21） · OpenAI 官网动态（12-12） · Google Blog：AI（12-19）",
+    "deck": "Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，OpenAI 发布旗舰 GPT-6.3 Astra，Google 的 Gemini Helium 主打高并发低延迟，本月模型竞争集中在编码与成本效率。",
+    "aside": {
+      "title": "本月主线",
+      "items": [
+        {
+          "title": "模型竞争",
+          "text": "Claude Opus 5.6 和 Claude Sonnet 5.6 主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。OpenAI 的 GPT-6.3 Astra 在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。Google 的 Gemini Helium 默认思考档输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。"
+        },
+        {
+          "title": "实时多模态",
+          "text": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。"
+        },
+        {
+          "title": "开放权重与创作模型",
+          "text": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能。阿里千问团队发布 Qwen4-35B-A3B，为原生多模态 MoE，支持文本、图像、视频输入和 1M token 上下文窗口。阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型；Google DeepMind 发布 Lyria 4 音乐模型。"
+        },
+        {
+          "title": "产品与行业",
+          "text": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务。OpenAI 推出 Skydive，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点。《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条。"
+        }
+      ],
+      "more": "完整 30 条见 02–05 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+          "url": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
+          "source": "Anthropic：Newsroom",
+          "date": "12-21",
+          "body": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。"
+        },
+        {
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+          "source": "OpenAI 官网动态",
+          "date": "12-12",
+          "body": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。"
+        },
+        {
+          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+          "source": "Google Blog：AI",
+          "date": "12-19",
+          "body": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。"
+        },
+        {
+          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "url": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3",
+          "source": "Google Blog：AI",
+          "date": "12-17",
+          "body": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。"
+        },
+        {
+          "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+          "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+          "source": "Hugging Face 官方团队博客",
+          "date": "12-04",
+          "body": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。"
+        },
+        {
+          "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+          "url": "https://aihot.news/items/r7esqa8l2ajp38b7t1g75e2os",
+          "source": "Moonshot AI：Kimi Blog",
+          "date": "12-21",
+          "body": "Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和图像、视频输入，今日起在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 和权重将在未来几周开放。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+          "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+          "source": "OpenAI 官网动态",
+          "date": "12-18",
+          "body": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。"
+        },
+        {
+          "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+          "url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
+          "source": "Qwen 官方博客",
+          "date": "12-30",
+          "body": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。"
+        },
+        {
+          "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+          "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+          "source": "Meta AI：Research Blog",
+          "date": "12-18",
+          "body": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。"
+        },
+        {
+          "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+          "url": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
+          "source": "Google Blog：AI",
+          "date": "12-16",
+          "body": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。"
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+          "url": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
+          "source": "OpenAI 官网动态",
+          "date": "12-21",
+          "body": "OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。"
+        },
+        {
+          "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+          "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+          "source": "Google DeepMind：Blog",
+          "date": "12-17",
+          "body": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。"
+        }
+      ],
+      "note": "本月新模型密集覆盖编码、图像、音乐与网络安全，开源侧有 Meta 的 Muse Glimmer 1.5 和千问 Qwen4-35B-A3B，长上下文与多模态成为共同配置。"
+    },
+    {
+      "num": "03",
+      "name": "产品发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+          "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+          "source": "Google DeepMind：Blog",
+          "date": "12-08",
+          "body": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。"
+        },
+        {
+          "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+          "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+          "source": "Gemini",
+          "date": "12-15",
+          "body": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。"
+        },
+        {
+          "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+          "url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+          "source": "OpenAI 官网动态",
+          "date": "12-15",
+          "body": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。"
+        },
+        {
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "source": "Google AI",
+          "date": "12-03",
+          "body": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。"
+        },
+        {
+          "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+          "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+          "source": "OpenAI 官网动态",
+          "date": "12-02",
+          "body": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。"
+        },
+        {
+          "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+          "url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+          "source": "Claude：Blog",
+          "date": "12-10",
+          "body": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。"
+        },
+        {
+          "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+          "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+          "source": "OpenAI 官网动态",
+          "date": "12-21",
+          "body": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。"
+        },
+        {
+          "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+          "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
+          "source": "Sundar Pichai",
+          "date": "12-10",
+          "body": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+          "source": "Anthropic：Newsroom",
+          "date": "12-05",
+          "body": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。"
+        },
+        {
+          "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+          "url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+          "source": "404 Media",
+          "date": "12-14",
+          "body": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。"
+        },
+        {
+          "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+          "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+          "source": "TechCrunch：AI",
+          "date": "12-13",
+          "body": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。"
+        },
+        {
+          "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
+          "url": "https://aihot.news/items/wfyq36y2sxiwnphtomykbxgn1",
+          "source": "IT之家·人工智能",
+          "date": "12-28",
+          "body": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。"
+        },
+        {
+          "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+          "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+          "source": "The Decoder：AI News",
+          "date": "12-06",
+          "body": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。"
+        },
+        {
+          "title": "美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人",
+          "url": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb",
+          "source": "Ars Technica：AI",
+          "date": "12-10",
+          "body": "美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。"
+        },
+        {
+          "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+          "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+          "source": "Dario Amodei",
+          "date": "12-18",
+          "body": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。"
+        },
+        {
+          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+          "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+          "source": "IT之家·人工智能",
+          "date": "12-20",
+          "body": "Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claude 回答 AI 研究相关问题时的表现。"
+        },
+        {
+          "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+          "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+          "source": "TechCrunch：AI",
+          "date": "12-17",
+          "body": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "name": "技巧与观点",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
+          "url": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
+          "source": "Dario Amodei：Blog",
+          "date": "11-30",
+          "body": "Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 月报",
+    "lines": [
+      "本版内容整理自 AIHOT 月报（2026-12），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "月报收录范围：北京时间 2026-12-01 至 2026-12-31。所有时间均为北京时间。"
+    ]
+  }
+}
