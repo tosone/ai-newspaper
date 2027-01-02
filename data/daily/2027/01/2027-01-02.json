@@ -1,0 +1,96 @@
+{
+  "kind": "daily",
+  "id": "2027-01-02",
+  "masthead": {
+    "cn": "AI 快报",
+    "en": "The Artificial Intelligence Daily"
+  },
+  "edition": "第 20270102 期",
+  "dateline": [
+    "**2027 年 1 月 2 日**　星期六",
+    "北京时间（UTC+8）",
+    "本版收录 01-01 08:00 至 01-02 08:00 的 AI 动态"
+  ],
+  "briefLabel": "今日导读",
+  "brief": [
+    "用户实测发现 Codex Desktop 在 analytics 关闭且本地关闭模型训练开关后仍上传原始 Git diff，作者在隔离的 Debian 13 Docker 环境中独立复现。",
+    "SpaceXSI 开启 Grok 5 测试，Artificial Analysis Intelligence Index 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6。",
+    "Anthropic 承认长期错误向 Sift 共享聊天标题、网页地址和位置等用户信息，工程负责人 Rahul Patil 就两起隐私事件致歉。"
+  ],
+  "lead": {
+    "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+    "deck": "作者在隔离的 Debian 13 Docker 环境中独立复现：Codex Desktop 在 analytics 关闭且本地关闭模型训练开关后仍上传原始 Git diff。",
+    "paragraphs": [
+      "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。",
+      "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。",
+      "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。"
+    ],
+    "source": "来源：Codex：GitHub Releases（01-02）· The Decoder：AI News（01-02）· IT之家·人工智能（01-02）",
+    "aside": {
+      "title": "今日其他看点",
+      "items": [
+        {
+          "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+          "text": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。"
+        },
+        {
+          "title": "Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+          "text": "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。"
+        },
+        {
+          "title": "Anthropic 工程负责人就隐私事件致歉",
+          "text": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。"
+        }
+      ],
+      "more": "本期共 4 条，见 02–03 版"
+    }
+  },
+  "sections": [
+    {
+      "num": "02",
+      "name": "模型发布/更新",
+      "cols": 3,
+      "items": [
+        {
+          "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+          "url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt",
+          "source": "The Decoder：AI News · 另外 1 家也报道了",
+          "body": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "name": "行业动态",
+      "cols": 3,
+      "items": [
+        {
+          "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+          "url": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5",
+          "source": "Codex：GitHub Releases · 另外 1 家也报道了",
+          "body": "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。",
+          "extra": "跟进：2027-01-01 的日报报道过这件事，这里是新进展 相关：OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能"
+        },
+        {
+          "title": "Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+          "url": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc",
+          "source": "IT之家·人工智能 · 另外 1 家也报道了",
+          "body": "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。"
+        },
+        {
+          "title": "Anthropic 工程负责人就隐私事件致歉",
+          "url": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
+          "source": "Anthropic",
+          "body": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "stamp": "AI 快报",
+    "lines": [
+      "本版内容整理自 AIHOT 日报（2027-01-02），数据来源：AIHOT（aihot.news）。标题、摘要来自第三方信源，仅供资料参考，数字与原话请回原文核对。",
+      "日报收录范围：北京时间 01-01 08:00 至 01-02 08:00。所有时间均为北京时间。"
+    ]
+  }
+}
